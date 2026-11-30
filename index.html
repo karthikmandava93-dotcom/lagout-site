@@ -1,3 +1,4 @@
+@'
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,12 +10,9 @@
     content="Lagout Technologies is a product-first software studio building fast, frictionless software products led by HumaveliOS."
   />
 
-  <!-- Custom Inline SVG Favicon (LO Monogram) -->
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050507'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,system-ui,sans-serif' font-weight='800' font-size='26' letter-spacing='-1'%3E%3Ctspan fill='%23fafafa'%3EL%3C/tspan%3E%3Ctspan fill='%2338bdf8'%3EO%3C/tspan%3E%3C/text%3E%3C/svg%3E"
-  />
+  <!-- Official Brand Favicon -->
+  <link rel="icon" type="image/png" href="./assets/lagout-profile.png" />
+  <link rel="apple-touch-icon" href="./assets/lagout-profile.png" />
 
   <!-- Open Graph / Social Preview Meta Tags -->
   <meta property="og:type" content="website" />
@@ -24,12 +22,14 @@
     property="og:description"
     content="A product-first software studio engineering fast, frictionless software products—led by HumaveliOS."
   />
+  <meta property="og:image" content="https://lagoutsite.pages.dev/assets/lagout-banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LagOut Technologies — Work Without the Wait." />
   <meta
     name="twitter:description"
     content="A product-first software studio engineering fast, frictionless software products—led by HumaveliOS."
   />
+  <meta name="twitter:image" content="https://lagoutsite.pages.dev/assets/lagout-banner.png" />
   <meta name="theme-color" content="#050507" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -43,7 +43,6 @@
       --bg-base: #050507;
       --bg-elevated: #0b0c10;
       --bg-card: rgba(17, 19, 24, 0.78);
-      --bg-card-solid: #111318;
       --border-subtle: rgba(255, 255, 255, 0.08);
       --border-hover: rgba(255, 255, 255, 0.16);
       --border-cyan: rgba(56, 189, 248, 0.32);
@@ -52,7 +51,6 @@
       --text-muted: #71717a;
       --cyan: #38bdf8;
       --cyan-bright: #7dd3fc;
-      --cyan-deep: #0284c7;
       --cyan-tint: rgba(56, 189, 248, 0.1);
       --emerald: #34d399;
       --radius-lg: 18px;
@@ -85,7 +83,6 @@
         radial-gradient(ellipse 70% 45% at 50% -12%, rgba(56, 189, 248, 0.15), transparent 65%),
         radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
       background-size: 100% 100%, 28px 28px;
-      background-position: 0 0, 0 0;
       overflow-x: hidden;
     }
 
@@ -115,7 +112,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(5, 5, 7, 0.76);
+      background: rgba(5, 5, 7, 0.78);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--border-subtle);
@@ -131,12 +128,27 @@
 
     .brand {
       display: inline-flex;
-      align-items: baseline;
-      gap: 7px;
+      align-items: center;
+      gap: 10px;
       font-size: 1.12rem;
       font-weight: 800;
       letter-spacing: -0.025em;
       white-space: nowrap;
+    }
+
+    .brand-avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+    }
+
+    .brand-text {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
     }
 
     .brand-sub {
@@ -190,7 +202,6 @@
       font-size: 0.76rem;
       font-weight: 600;
       color: var(--text-secondary);
-      letter-spacing: 0.01em;
       white-space: nowrap;
     }
 
@@ -253,7 +264,7 @@
 
     /* ================= HERO ================= */
     .hero {
-      padding: 120px 0 96px;
+      padding: 116px 0 92px;
       text-align: center;
     }
 
@@ -394,7 +405,7 @@
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 32px;
+      padding: 30px;
       border-radius: var(--radius-lg);
       background: var(--bg-card);
       backdrop-filter: blur(12px);
@@ -441,7 +452,7 @@
       font-weight: 700;
       letter-spacing: 0.09em;
       text-transform: uppercase;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .pill-live {
@@ -456,88 +467,66 @@
       border: 1px solid var(--border-subtle);
     }
 
+    .product-title-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .product-app-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      background: #060b1d;
+    }
+
     .product-card h3 {
       font-size: 1.55rem;
       font-weight: 800;
       letter-spacing: -0.025em;
-      margin-bottom: 10px;
       color: var(--text-primary);
+    }
+
+    .product-card.pipeline h3 {
+      margin-bottom: 10px;
     }
 
     .product-card p {
       color: var(--text-secondary);
       font-size: 0.95rem;
       line-height: 1.65;
-      margin-bottom: 22px;
+      margin-bottom: 20px;
     }
 
-    /* Mini Dark UI Preview Strip */
-    .ui-preview {
-      background: #07080b;
-      border: 1px solid var(--border-subtle);
+    /* Official HumaveliOS Banner Showcase */
+    .product-banner-wrap {
       border-radius: 12px;
-      padding: 12px 14px;
-      margin-bottom: 22px;
-      font-size: 0.76rem;
+      overflow: hidden;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      background: #030a1c;
+      margin-bottom: 20px;
     }
 
-    .ui-preview-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 10px;
-      color: var(--text-muted);
-      font-weight: 600;
-      font-size: 0.72rem;
-    }
-
-    .ui-dots {
-      display: inline-flex;
-      gap: 5px;
-    }
-
-    .ui-dots span {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.14);
-    }
-
-    .ui-metrics {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-    }
-
-    .ui-metric {
-      background: rgba(255, 255, 255, 0.025);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 8px;
-      padding: 8px 10px;
-    }
-
-    .ui-metric-label {
+    .product-banner {
       display: block;
-      font-size: 0.66rem;
-      color: var(--text-muted);
-      margin-bottom: 2px;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      transition: transform 0.35s ease;
     }
 
-    .ui-metric-val {
-      font-weight: 600;
-      color: var(--text-primary);
-      font-size: 0.8rem;
-    }
-
-    .ui-metric-val.live {
-      color: var(--emerald);
+    .product-card.featured:hover .product-banner {
+      transform: scale(1.02);
     }
 
     .tag-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 26px;
+      margin-bottom: 24px;
     }
 
     .tag {
@@ -697,7 +686,7 @@
     }
 
     .footer-tagline {
-      margin-top: 8px;
+      margin-top: 10px;
       font-size: 0.9rem;
       color: var(--text-muted);
     }
@@ -771,10 +760,6 @@
       .product-card {
         padding: 24px;
       }
-
-      .ui-metrics {
-        grid-template-columns: 1fr;
-      }
     }
   </style>
 </head>
@@ -783,8 +768,15 @@
   <header class="site-header">
     <div class="container nav-bar">
       <a href="#" class="brand" aria-label="LagOut Technologies Home">
-        <span>Lag<span class="text-cyan">Out</span></span>
-        <span class="brand-sub">Technologies</span>
+        <img
+          src="./assets/lagout-profile.png"
+          alt="LagOut Logo"
+          class="brand-avatar"
+        />
+        <span class="brand-text">
+          <span>Lag<span class="text-cyan">Out</span></span>
+          <span class="brand-sub">Technologies</span>
+        </span>
       </a>
 
       <nav aria-label="Primary Navigation">
@@ -861,32 +853,29 @@
                 <span class="status-dot" aria-hidden="true"></span>
                 PRODUCT 01 &bull; LIVE
               </div>
-              <h3>HumaveliOS</h3>
+
+              <div class="product-title-row">
+                <img
+                  src="./assets/humavelios-logo.png"
+                  alt="HumaveliOS Icon"
+                  class="product-app-icon"
+                />
+                <h3>HumaveliOS</h3>
+              </div>
+
               <p>
                 Our flagship platform built to streamline operations and eliminate workflow
                 friction with zero-wait performance.
               </p>
 
-              <!-- Lightweight Dark UI Preview -->
-              <div class="ui-preview" aria-hidden="true">
-                <div class="ui-preview-bar">
-                  <div class="ui-dots"><span></span><span></span><span></span></div>
-                  <span>humavelios.cv</span>
-                </div>
-                <div class="ui-metrics">
-                  <div class="ui-metric">
-                    <span class="ui-metric-label">Status</span>
-                    <span class="ui-metric-val live">● Operational</span>
-                  </div>
-                  <div class="ui-metric">
-                    <span class="ui-metric-label">Engine</span>
-                    <span class="ui-metric-val">People + Work</span>
-                  </div>
-                  <div class="ui-metric">
-                    <span class="ui-metric-label">Latency</span>
-                    <span class="ui-metric-val">Zero-Wait</span>
-                  </div>
-                </div>
+              <!-- Official HumaveliOS Banner -->
+              <div class="product-banner-wrap">
+                <img
+                  src="./assets/humavelios-banner.png"
+                  alt="HumaveliOS — People. Work. Intelligence."
+                  class="product-banner"
+                  loading="lazy"
+                />
               </div>
 
               <div class="tag-row">
@@ -1005,8 +994,15 @@
       <div class="footer-top">
         <div>
           <a href="#" class="brand">
-            <span>Lag<span class="text-cyan">Out</span></span>
-            <span class="brand-sub">Technologies</span>
+            <img
+              src="./assets/lagout-profile.png"
+              alt="LagOut Logo"
+              class="brand-avatar"
+            />
+            <span class="brand-text">
+              <span>Lag<span class="text-cyan">Out</span></span>
+              <span class="brand-sub">Technologies</span>
+            </span>
           </a>
           <p class="footer-tagline">Work Without the Wait.</p>
         </div>
@@ -1026,7 +1022,6 @@
   </footer>
 
   <script>
-    // Mobile Menu Toggle
     const toggle = document.getElementById("mobileToggle");
     const menu = document.getElementById("mobileMenu");
 
@@ -1042,7 +1037,6 @@
       });
     });
 
-    // Scroll Reveal for Cards
     const revealEls = document.querySelectorAll(".reveal");
     const revealObserver = new IntersectionObserver(
       (entries) => {
@@ -1057,7 +1051,6 @@
     );
     revealEls.forEach((el) => revealObserver.observe(el));
 
-    // Active Navbar Link Highlighting
     const sections = document.querySelectorAll("section[id], footer[id]");
     const navLinks = document.querySelectorAll(".nav-links a");
 
@@ -1075,7 +1068,6 @@
     );
     sections.forEach((sec) => navObserver.observe(sec));
 
-    // Waitlist Form Handler
     const waitlistForm = document.getElementById("waitlistForm");
     const waitlistEmail = document.getElementById("waitlistEmail");
     const waitlistMsg = document.getElementById("waitlistMsg");
@@ -1089,3 +1081,4 @@
   </script>
 </body>
 </html>
+'@ | Set-Content -Path index.html -Encoding UTF8
