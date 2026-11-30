@@ -1081,4 +1081,4 @@
   </script>
 </body>
 </html>
-'@ | Set-Content -Path index.html -Encoding UTF8
+(Get-Content index.html -Raw) -replace "^\s*@'\r?\n", "" -replace "\r?\n'@[\s\S]*$", "" | Set-Content index.html -Encoding UTF8
