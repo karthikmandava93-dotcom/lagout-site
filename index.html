@@ -4,63 +4,113 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="google-site-verification" content="e430f807bdb08fad" />
-  <title>LagOut Technologies &mdash; Work Without the Wait.</title>
+  <title>LagOut Technologies &mdash; Work Without the Wait</title>
   <meta
     name="description"
-    content="Lagout Technologies is a product-first software studio building fast, frictionless software products led by HumaveliOS."
+    content="LagOut Technologies builds focused operational software for growing teams. Flagship product HumaveliOS helps HR and People Ops teams spot team friction early and automate recurring workflows."
   />
+  <link rel="canonical" href="https://lagoutsite.pages.dev/" />
 
-  <!-- Official Brand Favicon -->
-  <link rel="icon" type="image/png" href="./assets/lagout-profile.png" />
+  <!-- Favicons & App Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/lagout-profile.png" />
   <link rel="apple-touch-icon" href="./assets/lagout-profile.png" />
+  <meta name="theme-color" content="#08090b" />
 
-  <!-- Open Graph / Social Preview Meta Tags -->
+  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LagOut Technologies" />
   <meta property="og:url" content="https://lagoutsite.pages.dev/" />
-  <meta property="og:title" content="LagOut Technologies &mdash; Work Without the Wait." />
+  <meta property="og:title" content="LagOut Technologies &mdash; Work Without the Wait" />
   <meta
     property="og:description"
-    content="A product-first software studio engineering fast, frictionless software products&mdash;led by HumaveliOS."
+    content="Operational software built to remove manual bottlenecks. Explore HumaveliOS for People Ops and workflow automation."
   />
   <meta property="og:image" content="https://lagoutsite.pages.dev/assets/lagout-banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="LagOut Technologies &mdash; Work Without the Wait." />
+  <meta name="twitter:title" content="LagOut Technologies &mdash; Work Without the Wait" />
   <meta
     name="twitter:description"
-    content="A product-first software studio engineering fast, frictionless software products&mdash;led by HumaveliOS."
+    content="Operational software built to remove manual bottlenecks. Explore HumaveliOS for People Ops and workflow automation."
   />
   <meta name="twitter:image" content="https://lagoutsite.pages.dev/assets/lagout-banner.png" />
-  <meta name="theme-color" content="#04060b" />
 
+  <!-- Non-blocking Google Fonts (Space Grotesk + Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet"
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'"
   />
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    />
+  </noscript>
+
+  <!-- Structured Data: Organization & SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "LagOut Technologies",
+        "url": "https://lagoutsite.pages.dev/",
+        "logo": "https://lagoutsite.pages.dev/assets/lagout-profile.png",
+        "slogan": "Work Without the Wait.",
+        "email": "hello@lagout.tech",
+        "sameAs": [
+          "https://github.com/karthikmandava93-dotcom",
+          "https://www.linkedin.com/company/lagout-technologies",
+          "https://x.com/lagouttech"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "HumaveliOS",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://www.humavelios.cv/",
+        "creator": {
+          "@type": "Organization",
+          "name": "LagOut Technologies"
+        },
+        "description": "People operations and friction detection workspace for growing teams."
+      }
+    ]
+  }
+  </script>
+
   <style>
     :root {
-      --bg-base: #04060b;
-      --bg-surface: #090d16;
-      --bg-card: rgba(13, 18, 30, 0.72);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-hover: rgba(56, 189, 248, 0.32);
-      --text-primary: #f8fafc;
-      --text-secondary: #94a3b8;
-      --text-muted: #64748b;
-      --cyan: #38bdf8;
-      --cyan-bright: #7dd3fc;
-      --indigo: #818cf8;
-      --emerald: #34d399;
-      --radius-xl: 20px;
+      --bg: #08090b;
+      --bg-elevated: #0f1115;
+      --bg-card: #13161c;
+      --bg-card-hover: #171b22;
+      --border: #222630;
+      --border-strong: #323846;
+      --text: #f4f5f7;
+      --text-secondary: #a6adbb;
+      --text-muted: #7c8494;
+      --accent: #a3e635;
+      --accent-hover: #bef264;
+      --accent-ink: #090d04;
+      --accent-tint: rgba(163, 230, 53, 0.1);
+      --accent-border: rgba(163, 230, 53, 0.34);
+      --amber: #fbbf24;
+      --danger: #f87171;
+      --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --radius-sm: 8px;
+      --radius-md: 12px;
       --radius-lg: 16px;
-      --radius-md: 10px;
-      --max-width: 1120px;
+      --max-w: 1140px;
     }
 
-    *,
-    *::before,
-    *::after {
+    *, *::before, *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -68,24 +118,24 @@
 
     html {
       scroll-behavior: smooth;
-      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background-color: var(--bg-base);
-      color: var(--text-primary);
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-body);
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+      text-rendering: optimizeLegibility;
     }
 
     body {
-      min-height: 100vh;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.6;
-      background-color: var(--bg-base);
       overflow-x: hidden;
-      position: relative;
     }
 
-    ::selection {
-      background: rgba(56, 189, 248, 0.3);
-      color: #ffffff;
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
     }
 
     a {
@@ -93,317 +143,128 @@
       text-decoration: none;
     }
 
+    button, input, textarea, select {
+      font: inherit;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      z-index: 100;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+    }
+
+    .skip-link:focus {
+      left: 16px;
+    }
+
     .container {
       width: 100%;
-      max-width: var(--max-width);
+      max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 24px;
-      position: relative;
-      z-index: 2;
+      padding: 0 20px;
     }
 
-    .text-cyan {
-      color: var(--cyan);
+    h1, h2, h3, .display-font {
+      font-family: var(--font-display);
+      letter-spacing: -0.03em;
     }
 
-    .mono {
-      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    .accent-text {
+      color: var(--accent);
     }
 
-    /* ================= AMBIENT BACKGROUND ================= */
-    .bg-stage {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      overflow: hidden;
+    .placeholder-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: rgba(251, 191, 36, 0.14);
+      color: var(--amber);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      vertical-align: middle;
     }
 
-    .bg-grid {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.032) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
-      background-size: 48px 48px;
-      mask-image: radial-gradient(ellipse 80% 60% at 50% 15%, #000 35%, transparent 100%);
-      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 15%, #000 35%, transparent 100%);
-    }
-
-    .aurora-orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(110px);
-      opacity: 0.55;
-      animation: floatOrb 14s ease-in-out infinite alternate;
-    }
-
-    .orb-1 {
-      width: 640px;
-      height: 360px;
-      top: -120px;
-      left: 50%;
-      transform: translateX(-50%);
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.28), rgba(14, 165, 233, 0.05) 70%);
-    }
-
-    .orb-2 {
-      width: 420px;
-      height: 420px;
-      top: 240px;
-      right: -120px;
-      background: radial-gradient(circle, rgba(99, 102, 241, 0.16), transparent 70%);
-      animation-delay: -5s;
-    }
-
-    .orb-3 {
-      width: 380px;
-      height: 380px;
-      top: 520px;
-      left: -140px;
-      background: radial-gradient(circle, rgba(56, 189, 248, 0.12), transparent 70%);
-      animation-delay: -9s;
-    }
-
-    @keyframes floatOrb {
-      0% {
-        transform: translate3d(-50%, 0, 0) scale(1);
-      }
-      100% {
-        transform: translate3d(-48%, 24px, 0) scale(1.06);
-      }
-    }
-
-    .orb-2,
-    .orb-3 {
-      animation-name: floatSideOrb;
-    }
-
-    @keyframes floatSideOrb {
-      0% {
-        transform: translate3d(0, 0, 0) scale(1);
-      }
-      100% {
-        transform: translate3d(18px, -22px, 0) scale(1.08);
-      }
-    }
-
-    /* ================= HEADER ================= */
+    /* ================= 1. STICKY NAVBAR ================= */
     .site-header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(4, 6, 11, 0.72);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(8, 9, 11, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
     }
 
-    .nav-bar {
+    .nav-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 70px;
-      gap: 20px;
+      height: 68px;
+      gap: 16px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
-      font-size: 1.14rem;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      white-space: nowrap;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.02em;
     }
 
-    .brand-avatar {
-      width: 34px;
-      height: 34px;
+    .brand-logo {
+      width: 32px;
+      height: 32px;
       border-radius: 50%;
+      border: 1px solid var(--border-strong);
       object-fit: cover;
-      border: 1px solid rgba(56, 189, 248, 0.45);
-      box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
     }
 
-    .brand-text {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 6px;
-    }
-
-    .brand-sub {
-      font-weight: 500;
+    .brand-suffix {
       color: var(--text-secondary);
+      font-weight: 500;
       font-size: 0.92rem;
     }
 
     .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 32px;
+      display: none;
       list-style: none;
+      align-items: center;
+      gap: 28px;
     }
 
     .nav-links a {
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 500;
       color: var(--text-secondary);
-      transition: color 0.2s ease;
-      position: relative;
-      padding: 6px 0;
+      transition: color 0.15s ease;
     }
 
     .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--text-primary);
+    .nav-links a[aria-current="page"] {
+      color: var(--text);
     }
 
-    .nav-links a.active::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      right: 0;
-      bottom: 0;
-      height: 2px;
-      border-radius: 2px;
-      background: var(--cyan);
-      box-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
-    }
-
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.07);
-      border: 1px solid rgba(56, 189, 248, 0.24);
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--cyan-bright);
-      white-space: nowrap;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--cyan);
-      box-shadow: 0 0 10px var(--cyan);
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% {
-        opacity: 1;
-        transform: scale(1);
-      }
-      50% {
-        opacity: 0.35;
-        transform: scale(0.8);
-      }
-    }
-
-    .mobile-toggle {
-      display: none;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-primary);
-      width: 38px;
-      height: 38px;
-      border-radius: 8px;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-    }
-
-    .mobile-menu {
-      display: none;
-      flex-direction: column;
-      gap: 14px;
-      padding: 16px 24px 22px;
-      border-top: 1px solid var(--border-subtle);
-      background: rgba(4, 6, 11, 0.96);
-    }
-
-    .mobile-menu.open {
+    .nav-actions {
       display: flex;
-    }
-
-    .mobile-menu a {
-      font-size: 0.96rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      padding: 4px 0;
-    }
-
-    /* ================= HERO ================= */
-    .hero {
-      padding: 72px 0 64px;
-      text-align: center;
-    }
-
-    .hero-inner {
-      max-width: 820px;
-      margin: 0 auto;
-    }
-
-    .hero-eyebrow {
-      display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.035);
-      border: 1px solid var(--border-subtle);
-      font-size: 0.78rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      margin-bottom: 24px;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-    }
-
-    .hero-eyebrow strong {
-      color: var(--cyan);
-      font-weight: 600;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.85rem, 6.4vw, 4.8rem);
-      font-weight: 800;
-      line-height: 1.04;
-      letter-spacing: -0.04em;
-      margin-bottom: 22px;
-      background: linear-gradient(180deg, #ffffff 35%, #cbd5e1 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .hero h1 .text-cyan {
-      background: linear-gradient(135deg, #bae6fd 0%, #38bdf8 50%, #0284c7 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .hero p {
-      font-size: clamp(1.03rem, 1.85vw, 1.18rem);
-      color: var(--text-secondary);
-      max-width: 640px;
-      margin: 0 auto 34px;
-      line-height: 1.65;
-    }
-
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 48px;
     }
 
     .btn {
@@ -411,1198 +272,1778 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 13px 26px;
-      border-radius: var(--radius-md);
-      font-size: 0.94rem;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
       font-weight: 600;
-      letter-spacing: -0.01em;
-      transition: transform 0.18s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
       cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
     }
 
     .btn-primary {
-      background: linear-gradient(180deg, #7dd3fc 0%, #38bdf8 100%);
-      color: #030712;
-      border: 1px solid rgba(186, 230, 253, 0.7);
-      box-shadow: 0 0 32px rgba(56, 189, 248, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
     }
 
     .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 36px rgba(56, 189, 248, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+      transform: translateY(-1px);
     }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-primary);
-      border: 1px solid var(--border-subtle);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      background: var(--bg-card);
+      color: var(--text);
+      border-color: var(--border-strong);
     }
 
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: rgba(255, 255, 255, 0.2);
-      transform: translateY(-2px);
+      background: var(--bg-card-hover);
+      border-color: var(--text-secondary);
     }
 
-    /* ================= INTERACTIVE STUDIO CONSOLE (ABOVE THE FOLD) ================= */
-    .studio-console {
-      max-width: 920px;
-      margin: 0 auto;
-      border-radius: var(--radius-xl);
-      background: rgba(11, 15, 26, 0.82);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(56, 189, 248, 0.22);
-      box-shadow:
-        0 24px 70px -20px rgba(0, 0, 0, 0.85),
-        0 0 50px -15px rgba(56, 189, 248, 0.2),
-        inset 0 1px 0 rgba(255, 255, 255, 0.1);
-      overflow: hidden;
-      text-align: left;
-    }
-
-    .console-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 12px 18px;
-      background: rgba(255, 255, 255, 0.025);
-      border-bottom: 1px solid var(--border-subtle);
-      flex-wrap: wrap;
-    }
-
-    .console-dots {
+    .menu-btn {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-    }
-
-    .console-dots span {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: rgba(255, 255, 255, 0.15);
-    }
-
-    .console-dots span:first-child {
-      background: rgba(56, 189, 248, 0.7);
-    }
-
-    .console-tabs {
-      display: inline-flex;
-      gap: 6px;
-      background: rgba(4, 6, 11, 0.65);
-      padding: 4px;
-      border-radius: 9px;
-      border: 1px solid var(--border-subtle);
-    }
-
-    .console-tab {
-      background: transparent;
-      border: none;
-      color: var(--text-secondary);
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.74rem;
-      font-weight: 500;
-      padding: 5px 12px;
-      border-radius: 6px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .console-tab:hover {
-      color: var(--text-primary);
-    }
-
-    .console-tab.active {
-      background: rgba(56, 189, 248, 0.14);
-      color: var(--cyan-bright);
-      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.32);
-    }
-
-    .console-ping {
-      font-size: 0.73rem;
-      color: var(--emerald);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .console-body {
-      padding: 24px;
-    }
-
-    .console-panel {
-      display: none;
-      animation: fadePanel 0.28s ease;
-    }
-
-    .console-panel.active {
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 24px;
-      align-items: center;
-    }
-
-    @keyframes fadePanel {
-      from {
-        opacity: 0;
-        transform: translateY(4px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .console-banner {
-      width: 100%;
-      border-radius: 12px;
-      border: 1px solid rgba(56, 189, 248, 0.24);
-      display: block;
-      box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.8);
-    }
-
-    .console-meta-kicker {
-      font-size: 0.72rem;
-      color: var(--cyan);
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      margin-bottom: 6px;
-      display: block;
-    }
-
-    .console-meta h3 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-    }
-
-    .console-meta p {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      margin-bottom: 16px;
-      max-width: none;
-      line-height: 1.6;
-    }
-
-    .telemetry-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      margin-bottom: 18px;
-    }
-
-    .telemetry-cell {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-subtle);
-      border-radius: 8px;
-      padding: 8px 10px;
-    }
-
-    .telemetry-cell span {
-      display: block;
-      font-size: 0.66rem;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .telemetry-cell strong {
-      font-size: 0.82rem;
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    .console-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--cyan);
-      transition: color 0.2s ease, transform 0.2s ease;
-    }
-
-    .console-link:hover {
-      color: var(--cyan-bright);
-      transform: translateX(3px);
-    }
-
-    /* ================= SECTIONS ================= */
-    section {
-      padding: 84px 0;
-    }
-
-    .section-header {
-      margin-bottom: 42px;
-    }
-
-    .section-kicker {
-      display: inline-block;
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--cyan);
-      margin-bottom: 10px;
-    }
-
-    .section-title {
-      font-size: clamp(1.8rem, 3.3vw, 2.4rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 10px;
-      color: var(--text-primary);
-    }
-
-    .section-subtitle {
-      color: var(--text-secondary);
-      max-width: 560px;
-      font-size: 0.98rem;
-    }
-
-    /* ================= SCROLL REVEAL & SPOTLIGHT CARDS ================= */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.6s ease, transform 0.6s ease;
-    }
-
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .spotlight-card {
-      position: relative;
-      overflow: hidden;
-    }
-
-    .spotlight-card::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(
-        420px circle at var(--mouse-x, 50%) var(--mouse-y, 0%),
-        rgba(56, 189, 248, 0.12),
-        transparent 60%
-      );
-      opacity: 0;
-      transition: opacity 0.35s ease;
-      pointer-events: none;
-    }
-
-    .spotlight-card:hover::before {
-      opacity: 1;
-    }
-
-    /* ================= PRODUCTS ================= */
-    .products-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .product-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 32px;
-      border-radius: var(--radius-xl);
-      background: var(--bg-card);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid var(--border-subtle);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
-      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .product-card.featured {
-      border-color: rgba(56, 189, 248, 0.35);
-      background: linear-gradient(160deg, rgba(56, 189, 248, 0.09) 0%, rgba(13, 18, 30, 0.88) 48%);
-      box-shadow:
-        inset 0 1px 0 rgba(56, 189, 248, 0.3),
-        0 20px 55px -24px rgba(56, 189, 248, 0.28);
-    }
-
-    .product-card.featured:hover {
-      border-color: rgba(56, 189, 248, 0.65);
-      transform: translateY(-4px);
-    }
-
-    .product-card.pipeline {
-      background: linear-gradient(160deg, rgba(99, 102, 241, 0.05) 0%, rgba(10, 14, 24, 0.78) 55%);
-      border: 1px dashed rgba(148, 163, 184, 0.22);
-    }
-
-    .product-card.pipeline:hover {
-      border-color: rgba(56, 189, 248, 0.35);
-      transform: translateY(-4px);
-    }
-
-    .product-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      width: fit-content;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
-
-    .pill-live {
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--cyan);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-    }
-
-    .pill-dev {
-      background: rgba(129, 140, 248, 0.1);
-      color: #a5b4fc;
-      border: 1px solid rgba(129, 140, 248, 0.28);
-    }
-
-    .product-title-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .product-app-icon {
+      justify-content: center;
       width: 40px;
       height: 40px;
-      border-radius: 10px;
-      object-fit: cover;
-      border: 1px solid rgba(56, 189, 248, 0.32);
-      background: #060b1d;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
     }
 
-    .product-card h3 {
-      font-size: 1.55rem;
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      color: var(--text-primary);
+    .mobile-drawer {
+      display: none;
+      flex-direction: column;
+      gap: 12px;
+      padding: 16px 20px 22px;
+      border-top: 1px solid var(--border);
+      background: var(--bg-elevated);
     }
 
-    .product-card.pipeline h3 {
-      margin-bottom: 10px;
+    .mobile-drawer.open {
+      display: flex;
     }
 
-    .product-card p {
+    .mobile-drawer a {
+      padding: 6px 0;
       color: var(--text-secondary);
-      font-size: 0.95rem;
+      font-weight: 500;
+    }
+
+    /* ================= 2. HERO ================= */
+    .hero {
+      padding: 56px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.25rem, 5vw, 3.65rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 18px;
+      color: var(--text);
+    }
+
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+      max-width: 54ch;
+      margin-bottom: 28px;
       line-height: 1.65;
-      margin-bottom: 20px;
     }
 
-    /* Official HumaveliOS Banner Showcase */
-    .product-banner-wrap {
-      border-radius: 12px;
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .hero-ctas .btn {
+      padding: 12px 22px;
+      font-size: 0.96rem;
+    }
+
+    .hero-note {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Real Product UI Mockup */
+    .ui-mockup {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
       overflow: hidden;
-      border: 1px solid rgba(56, 189, 248, 0.24);
-      background: #030a1c;
-      margin-bottom: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
     }
 
-    .product-banner {
-      display: block;
-      width: 100%;
-      height: auto;
-      object-fit: cover;
-      transition: transform 0.4s ease;
-    }
-
-    .product-card.featured:hover .product-banner {
-      transform: scale(1.025);
-    }
-
-    /* Blueprint Radar Visual for Product 02 */
-    .labs-blueprint {
-      border-radius: 12px;
-      border: 1px solid rgba(129, 140, 248, 0.2);
-      background:
-        radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.1), transparent 68%),
-        #060913;
-      padding: 20px;
-      margin-bottom: 20px;
+    .mockup-topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      background: #0b0d10;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mockup-app-id {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    .mockup-app-id img {
+      width: 24px;
+      height: 24px;
+      border-radius: 6px;
+    }
+
+    .mockup-pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-tint);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    .mockup-body {
+      padding: 18px;
+      display: grid;
       gap: 14px;
     }
 
-    .labs-pulse-ring {
-      width: 48px;
-      height: 48px;
-      border-radius: 50%;
-      border: 1px solid rgba(56, 189, 248, 0.4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--cyan);
-      background: rgba(56, 189, 248, 0.08);
-      box-shadow: 0 0 24px rgba(56, 189, 248, 0.22);
-      flex-shrink: 0;
+    .mockup-kpis {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
     }
 
-    .labs-blueprint-text {
-      font-size: 0.82rem;
-      color: var(--text-secondary);
+    .kpi-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 11px 12px;
     }
 
-    .labs-blueprint-text strong {
+    .kpi-label {
+      font-size: 0.72rem;
+      color: var(--text-muted);
       display: block;
-      color: var(--text-primary);
-      font-size: 0.88rem;
       margin-bottom: 2px;
     }
 
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
+    .kpi-val {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
     }
 
-    .tag {
-      font-size: 0.75rem;
-      font-weight: 500;
-      color: #cbd5e1;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid var(--border-subtle);
-      padding: 4px 10px;
-      border-radius: 6px;
+    .kpi-val.lime {
+      color: var(--accent);
     }
 
-    .product-action {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      width: fit-content;
-      padding: 12px 22px;
-      border-radius: var(--radius-md);
-      font-size: 0.92rem;
-      font-weight: 600;
-      background: var(--text-primary);
-      color: #04060b;
-      transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
-    }
-
-    .product-action:hover {
-      background: var(--cyan);
-      color: #030712;
-      transform: translateX(3px);
-      box-shadow: 0 0 28px rgba(56, 189, 248, 0.4);
-    }
-
-    /* Waitlist Form */
-    .waitlist-form {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .waitlist-input {
-      flex: 1 1 200px;
-      padding: 11px 14px;
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-subtle);
-      background: rgba(4, 6, 11, 0.85);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 0.88rem;
-      outline: none;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .waitlist-input:focus {
-      border-color: var(--cyan);
-      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.14);
-    }
-
-    .waitlist-input::placeholder {
-      color: var(--text-muted);
-    }
-
-    .waitlist-btn {
-      padding: 11px 18px;
-      border-radius: var(--radius-md);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      background: rgba(56, 189, 248, 0.12);
-      color: var(--cyan-bright);
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background-color 0.2s ease, color 0.2s ease;
-    }
-
-    .waitlist-btn:hover {
-      background: var(--cyan);
-      color: #030712;
-    }
-
-    .waitlist-msg {
-      margin-top: 10px;
-      font-size: 0.82rem;
-      color: var(--emerald);
-      display: none;
-    }
-
-    /* ================= PRINCIPLES ================= */
-    .principles-section {
-      border-top: 1px solid var(--border-subtle);
-    }
-
-    .principles-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 22px;
-    }
-
-    .principle-card {
-      padding: 30px;
-      border-radius: var(--radius-xl);
+    .radar-list {
       background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
-      transition: border-color 0.22s ease, transform 0.22s ease;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      display: grid;
+      gap: 10px;
     }
 
-    .principle-card:hover {
-      border-color: var(--border-hover);
-      transform: translateY(-3px);
-    }
-
-    .principle-top {
+    .radar-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 22px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
     }
 
-    .icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 11px;
+    .radar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 10px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      font-size: 0.83rem;
+    }
+
+    .radar-title {
+      font-weight: 600;
+      color: var(--text);
+      display: block;
+    }
+
+    .radar-meta {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .sev-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 5px;
+      white-space: nowrap;
+    }
+
+    .sev-high {
+      background: rgba(251, 191, 36, 0.14);
+      color: var(--amber);
+      border: 1px solid rgba(251, 191, 36, 0.32);
+    }
+
+    .sev-ok {
+      background: var(--accent-tint);
+      color: var(--accent);
+      border: 1px solid var(--accent-border);
+    }
+
+    /* ================= 3. PROOF STRIP ================= */
+    .proof-strip {
+      padding: 32px 0;
+      background: var(--bg-elevated);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .proof-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .proof-number {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .proof-label {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* ================= SHARED SECTION STYLES ================= */
+    .section {
+      padding: 76px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 660px;
+      margin-bottom: 40px;
+    }
+
+    .section-kicker {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+    }
+
+    /* ================= 4. HUMAVELIOS PRODUCT & HOW IT WORKS ================= */
+    .product-showcase {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      margin-bottom: 44px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+    }
+
+    .feature-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      color: var(--cyan);
-      box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      margin-bottom: 14px;
     }
 
-    .principle-badge {
-      font-size: 0.7rem;
+    .feature-card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .product-media-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .product-media-card img {
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      width: 100%;
+    }
+
+    .steps-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+    }
+
+    .steps-title {
+      font-size: 1.25rem;
+      margin-bottom: 20px;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .step-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .step-card h4 {
+      font-family: var(--font-display);
+      font-size: 1.12rem;
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    /* ================= 5. USE CASES ================= */
+    .cards-3 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .info-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+    }
+
+    .info-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .info-card p {
+      font-size: 0.94rem;
+      color: var(--text-secondary);
+    }
+
+    /* ================= 6. LAGOUT LABS (COMING SOON) ================= */
+    .labs-panel {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 30px 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .labs-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .form-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .input-field {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.94rem;
+    }
+
+    .input-field::placeholder {
       color: var(--text-muted);
-      padding: 4px 9px;
-      border-radius: 6px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-subtle);
+    }
+
+    .input-field:focus {
+      border-color: var(--accent);
+    }
+
+    .consent-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      cursor: pointer;
+    }
+
+    .consent-label input[type="checkbox"] {
+      margin-top: 3px;
+      accent-color: var(--accent);
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .honeypot {
+      position: absolute;
+      left: -9999px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .form-status {
+      font-size: 0.86rem;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      display: none;
+    }
+
+    .form-status.success {
+      display: block;
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+    }
+
+    .form-status.error {
+      display: block;
+      background: rgba(248, 113, 113, 0.12);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      color: var(--danger);
+    }
+
+    /* ================= 7. STUDIO PRINCIPLES ================= */
+    .principle-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
     }
 
     .principle-card h3 {
       font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-      color: var(--text-primary);
+      margin-bottom: 8px;
     }
 
     .principle-card p {
       font-size: 0.93rem;
       color: var(--text-secondary);
-      line-height: 1.65;
     }
 
-    /* ================= FOOTER ================= */
-    .site-footer {
-      border-top: 1px solid var(--border-subtle);
-      padding: 54px 0 44px;
-      background: rgba(4, 6, 11, 0.9);
-      position: relative;
-      z-index: 2;
+    .example-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-elevated);
+      border-left: 3px solid var(--accent);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
     }
 
-    .footer-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 32px;
-      flex-wrap: wrap;
-      margin-bottom: 36px;
+    .example-box strong {
+      color: var(--text);
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 2px;
     }
 
-    .footer-tagline {
-      margin-top: 10px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
+    /* ================= 8. ABOUT / TEAM ================= */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
     }
 
-    .footer-links {
+    .story-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+    }
+
+    .story-box p + p {
+      margin-top: 14px;
+    }
+
+    .story-box p {
+      color: var(--text-secondary);
+      font-size: 0.97rem;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .team-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
       display: flex;
       align-items: center;
-      gap: 26px;
-      flex-wrap: wrap;
+      gap: 16px;
     }
 
-    .footer-links a {
-      font-size: 0.9rem;
-      font-weight: 500;
+    .team-avatar {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .team-name {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.04rem;
+    }
+
+    .team-role {
+      font-size: 0.86rem;
       color: var(--text-secondary);
-      transition: color 0.2s ease;
+      margin-bottom: 6px;
     }
 
-    .footer-links a:hover {
-      color: var(--cyan);
+    .team-link {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent);
     }
 
-    .footer-bottom {
+    .team-link:hover {
+      text-decoration: underline;
+    }
+
+    /* ================= 9. TESTIMONIALS / LOGOS (HIDDEN UNTIL REAL CONTENT) ================= */
+    #social-proof[hidden] {
+      display: none !important;
+    }
+
+    /* ================= 10. FAQ ACCORDION ================= */
+    .faq-list {
+      max-width: 820px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-btn {
+      width: 100%;
+      text-align: left;
+      background: none;
+      border: none;
+      padding: 18px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
+      font-family: var(--font-display);
+      font-size: 1.03rem;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .faq-btn:hover {
+      background: var(--bg-card-hover);
+    }
+
+    .faq-icon {
+      font-size: 1.25rem;
+      color: var(--accent);
+      transition: transform 0.2s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-btn[aria-expanded="true"] .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-panel {
+      padding: 0 20px 18px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+    }
+
+    .faq-panel[hidden] {
+      display: none;
+    }
+
+    /* ================= 11. FINAL CTA & DEMO / CONTACT FORM ================= */
+    .cta-section {
+      padding: 76px 0;
+    }
+
+    .cta-box {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    .cta-copy h2 {
+      font-size: clamp(1.75rem, 3.4vw, 2.35rem);
+      line-height: 1.14;
+      margin-bottom: 12px;
+    }
+
+    .cta-copy p {
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .cta-direct {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .cta-direct a {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .contact-form {
+      display: grid;
+      gap: 12px;
+    }
+
+    .field-group {
+      display: grid;
+      gap: 6px;
+    }
+
+    .field-group label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 44px 0 36px;
+      background: #060709;
+    }
+
+    .footer-top {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .footer-tagline {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+
+    .footer-nav {
+      display: flex;
       flex-wrap: wrap;
-      padding-top: 24px;
-      border-top: 1px solid var(--border-subtle);
+      gap: 20px;
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+    }
+
+    .footer-nav a:hover {
+      color: var(--accent);
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
       font-size: 0.84rem;
       color: var(--text-muted);
     }
 
-    .footer-contact {
-      color: var(--text-secondary);
-      font-weight: 500;
-      transition: color 0.2s ease;
+    .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
     }
 
-    .footer-contact:hover {
-      color: var(--cyan);
+    .footer-legal a:hover {
+      color: var(--text);
     }
 
-    /* ================= RESPONSIVE ================= */
-    @media (max-width: 900px) {
-      .principles-grid,
-      .products-grid,
-      .console-panel.active {
-        grid-template-columns: 1fr;
+    /* ================= SUBTLE SCROLL REVEAL ================= */
+    .reveal {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .js-ready .reveal {
+        opacity: 0;
+        transform: translateY(12px);
+        transition: opacity 0.45s ease, transform 0.45s ease;
+      }
+
+      .js-ready .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
       }
     }
 
-    @media (max-width: 768px) {
-      .nav-links,
-      .nav-bar .status-badge {
+    /* ================= RESPONSIVE BREAKPOINTS ================= */
+    @media (min-width: 768px) {
+      .nav-links {
+        display: flex;
+      }
+
+      .menu-btn {
         display: none;
       }
 
-      .mobile-toggle {
-        display: inline-flex;
+      .proof-grid {
+        grid-template-columns: repeat(4, 1fr);
       }
 
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .steps-grid,
+      .cards-3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .form-row {
+        flex-direction: row;
+      }
+
+      .form-row .btn {
+        white-space: nowrap;
+      }
+
+      .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-top,
+      .footer-bottom {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    @media (min-width: 960px) {
       .hero {
-        padding: 54px 0 48px;
+        padding: 80px 0 84px;
       }
 
-      section {
-        padding: 64px 0;
+      .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 44px;
       }
 
-      .product-card {
-        padding: 24px;
+      .product-showcase {
+        grid-template-columns: 1.25fr 0.75fr;
+        align-items: stretch;
       }
 
-      .telemetry-strip {
-        grid-template-columns: 1fr;
+      .labs-panel {
+        grid-template-columns: 1.1fr 0.9fr;
+        padding: 36px;
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+      }
+
+      .cta-box {
+        grid-template-columns: 1fr 1fr;
+        padding: 44px;
+        align-items: center;
       }
     }
   </style>
 </head>
 <body>
-  <!-- Ambient Animated Stage -->
-  <div class="bg-stage" aria-hidden="true">
-    <div class="bg-grid"></div>
-    <div class="aurora-orb orb-1"></div>
-    <div class="aurora-orb orb-2"></div>
-    <div class="aurora-orb orb-3"></div>
-  </div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ================= HEADER ================= -->
+  <!-- ================= 1. STICKY NAVBAR ================= -->
   <header class="site-header">
-    <div class="container nav-bar">
-      <a href="#" class="brand" aria-label="LagOut Technologies Home">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="LagOut Technologies home">
         <img
           src="./assets/lagout-profile.png"
-          alt="LagOut Logo"
-          class="brand-avatar"
+          alt="LagOut Technologies emblem"
+          width="32"
+          height="32"
+          class="brand-logo"
         />
-        <span class="brand-text">
-          <span>Lag<span class="text-cyan">Out</span></span>
-          <span class="brand-sub">Technologies</span>
-        </span>
+        <span>Lag<span class="accent-text">Out</span> <span class="brand-suffix">Technologies</span></span>
       </a>
 
-      <nav aria-label="Primary Navigation">
+      <nav aria-label="Primary navigation">
         <ul class="nav-links">
-          <li><a href="#products">Products</a></li>
-          <li><a href="#principles">Principles</a></li>
+          <li><a href="#product">Product</a></li>
+          <li><a href="#how-it-works">How it works</a></li>
+          <li><a href="#studio">Studio</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
 
-      <div class="status-badge">
-        <span class="status-dot" aria-hidden="true"></span>
-        Zero-Lag Systems
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary">Book a demo</a>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
-
-      <button
-        class="mobile-toggle"
-        id="mobileToggle"
-        aria-label="Toggle navigation menu"
-        aria-expanded="false"
-      >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
     </div>
 
-    <div class="mobile-menu" id="mobileMenu">
-      <a href="#products">Products</a>
-      <a href="#principles">Principles</a>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#product">Product</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#studio">Studio</a>
       <a href="#contact">Contact</a>
-      <div class="status-badge" style="width: fit-content; margin-top: 4px;">
-        <span class="status-dot" aria-hidden="true"></span>
-        Zero-Lag Systems
-      </div>
     </div>
   </header>
 
-  <!-- ================= MAIN ================= -->
-  <main>
-    <!-- HERO -->
+  <main id="main-content">
+    <!-- ================= 2. HERO ================= -->
     <section class="hero">
-      <div class="container hero-inner">
-        <div class="hero-eyebrow">
-          <span class="status-dot" aria-hidden="true"></span>
-          <span>Product-First Software Studio &bull; <strong>HumaveliOS Live</strong></span>
-        </div>
-
-        <h1>Work Without <span class="text-cyan">the Wait.</span></h1>
-        <p>
-          We engineer fast, frictionless software products that eliminate operational lag
-          and manual bottlenecks&mdash;built for speed, reliability, and scale.
-        </p>
-
-        <div class="hero-actions">
-          <a href="#products" class="btn btn-primary">Explore Products</a>
-          <a href="#principles" class="btn btn-secondary">Our Principles</a>
-        </div>
-
-        <!-- Interactive Studio Preview Console (Visible Above the Fold) -->
-        <div class="studio-console">
-          <div class="console-bar">
-            <div class="console-dots" aria-hidden="true">
-              <span></span><span></span><span></span>
-            </div>
-
-            <div class="console-tabs" role="tablist" aria-label="Studio Product Preview">
-              <button class="console-tab active" role="tab" aria-selected="true" data-tab="humavelios">
-                01. HumaveliOS [LIVE]
-              </button>
-              <button class="console-tab" role="tab" aria-selected="false" data-tab="labs">
-                02. LagOut Labs [IN DEV]
-              </button>
-            </div>
-
-            <div class="console-ping mono">
-              <span>&#9679;</span> ZERO-WAIT RUNTIME
-            </div>
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>LagOut Technologies &bull; Work Without the Wait</span>
           </div>
 
-          <div class="console-body">
-            <!-- Tab 1: HumaveliOS -->
-            <div class="console-panel active" id="panel-humavelios">
+          <h1>
+            Cut People Ops bottlenecks before they slow down <span class="accent-text">growing teams.</span>
+          </h1>
+
+          <p class="hero-sub">
+            HumaveliOS connects your HR and team tools to flag workload friction early and automate
+            repetitive onboarding, handoff, and approval tasks in one workspace.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Book a demo</a>
+            <a href="#how-it-works" class="btn btn-secondary">See how it works</a>
+          </div>
+
+          <p class="hero-note">
+            Built for HR and People Ops teams at 25&ndash;500 person companies. Live at
+            <a href="https://www.humavelios.cv/" target="_blank" rel="noopener noreferrer" class="accent-text">humavelios.cv</a>.
+          </p>
+        </div>
+
+        <!-- Product UI Mockup -->
+        <aside class="ui-mockup" aria-label="HumaveliOS People Friction Radar interface preview">
+          <div class="mockup-topbar">
+            <div class="mockup-app-id">
+              <img
+                src="./assets/humavelios-logo.png"
+                alt="HumaveliOS product icon"
+                width="24"
+                height="24"
+              />
+              <span>HumaveliOS &mdash; Friction Radar</span>
+            </div>
+            <span class="mockup-pill">Live Workspace</span>
+          </div>
+
+          <div class="mockup-body">
+            <div class="mockup-kpis">
+              <div class="kpi-box">
+                <span class="kpi-label">Active Alerts</span>
+                <span class="kpi-val">3 Open</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-label">Auto-Resolved</span>
+                <span class="kpi-val lime">18 / wk</span>
+              </div>
+              <div class="kpi-box">
+                <span class="kpi-label">Avg. Response</span>
+                <span class="kpi-val">&lt; 15 min</span>
+              </div>
+            </div>
+
+            <div class="radar-list">
+              <div class="radar-header">
+                <span>Detected Workflow Friction</span>
+                <span>Status</span>
+              </div>
+
+              <div class="radar-row">
+                <div>
+                  <span class="radar-title">Engineering Onboarding Access</span>
+                  <span class="radar-meta">4 new hires &bull; Tool provisioning triggered</span>
+                </div>
+                <span class="sev-badge sev-ok">Automated</span>
+              </div>
+
+              <div class="radar-row">
+                <div>
+                  <span class="radar-title">After-Hours Handoff Spike (Product)</span>
+                  <span class="radar-meta">2 consecutive sprints &bull; Manager check-in queued</span>
+                </div>
+                <span class="sev-badge sev-high">Needs Review</span>
+              </div>
+
+              <div class="radar-row">
+                <div>
+                  <span class="radar-title">Probation 30-Day Review Reminders</span>
+                  <span class="radar-meta">6 reviews scheduled &bull; Calendar invites sent</span>
+                </div>
+                <span class="sev-badge sev-ok">On Track</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 3. PROOF STRIP ================= -->
+    <section class="proof-strip" aria-label="Key product and studio metrics">
+      <div class="container proof-grid">
+        <div class="proof-item">
+          <div class="proof-number"><span class="placeholder-tag">Placeholder</span> [X]%</div>
+          <p class="proof-label">Reduction in manual onboarding follow-ups [replace with verified pilot data]</p>
+        </div>
+
+        <div class="proof-item">
+          <div class="proof-number">&lt; 1.0s</div>
+          <p class="proof-label">Target initial page load on edge-cached Cloudflare Pages</p>
+        </div>
+
+        <div class="proof-item">
+          <div class="proof-number"><span class="placeholder-tag">Placeholder</span> [X] hrs/wk</div>
+          <p class="proof-label">Saved per People Ops manager [replace with customer benchmark]</p>
+        </div>
+
+        <div class="proof-item">
+          <div class="proof-number">1 Live / 1 In Dev</div>
+          <p class="proof-label">HumaveliOS in production; Product 02 in active engineering</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. HUMAVELIOS SECTION ================= -->
+    <section id="product" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Flagship Product &bull; 01</span>
+          <h2>HumaveliOS: People operations without spreadsheet chasing</h2>
+          <p>
+            Built for HR leads and department managers who need clear visibility into team health
+            and routine workflows without adding another heavy enterprise suite.
+          </p>
+        </div>
+
+        <div class="product-showcase">
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+                </svg>
+              </div>
+              <h3>People Friction Radar</h3>
+              <p>Flags stalled approvals, overload patterns, and missed check-ins before they become attrition.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 11 12 14 22 4"></polyline>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+              </div>
+              <h3>Zero-Wait Onboarding Flows</h3>
+              <p>Triggers role-specific checklists, tool access requests, and 30-60-90 day milestones automatically.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h3>Unified Employee Directory</h3>
+              <p>Keeps reporting lines, roles, locations, and status changes synced in one fast searchable record.</p>
+            </article>
+
+            <article class="feature-card reveal">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+              </div>
+              <h3>Role-Scoped Audit Trails</h3>
+              <p>Gives HR and leadership clean, permission-controlled logs of every workflow action and resolution.</p>
+            </article>
+          </div>
+
+          <aside class="product-media-card reveal">
+            <div>
               <img
                 src="./assets/humavelios-banner.png"
-                alt="HumaveliOS &mdash; People. Work. Intelligence."
-                class="console-banner"
+                alt="HumaveliOS &mdash; People, Work, Intelligence banner"
+                width="800"
+                height="300"
+                loading="lazy"
               />
-              <div class="console-meta">
-                <span class="console-meta-kicker mono">Flagship Release &bull; Product 01</span>
-                <h3>HumaveliOS</h3>
-                <p>
-                  People, work, and operational intelligence unified in a zero-wait workspace.
-                </p>
-                <div class="telemetry-strip">
-                  <div class="telemetry-cell">
-                    <span>State</span>
-                    <strong style="color: var(--emerald);">Live Prod</strong>
-                  </div>
-                  <div class="telemetry-cell">
-                    <span>Core</span>
-                    <strong>Friction Radar</strong>
-                  </div>
-                  <div class="telemetry-cell">
-                    <span>Speed</span>
-                    <strong>Zero-Lag</strong>
-                  </div>
-                </div>
-                <a
-                  href="https://www.humavelios.cv/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="console-link"
-                >
-                  Open humavelios.cv &rarr;
-                </a>
-              </div>
+              <h3 style="margin-top: 16px; font-size: 1.2rem;">Explore the live product</h3>
+              <p style="color: var(--text-secondary); font-size: 0.92rem; margin-top: 6px;">
+                Test the active workspace or schedule a walkthrough tailored to your team size.
+              </p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+              <a
+                href="https://www.humavelios.cv/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Open HumaveliOS &rarr;
+              </a>
+              <a href="#contact" class="btn btn-secondary">Request walkthrough</a>
+            </div>
+          </aside>
+        </div>
+
+        <!-- How it works: 3-step flow -->
+        <div id="how-it-works" class="steps-box reveal">
+          <h3 class="steps-title">How HumaveliOS works</h3>
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-num">Step 01 &bull; Connect</span>
+              <h4>Sync your roster and tools</h4>
+              <p>Import your team directory and connect existing calendar, chat, and HR records in minutes.</p>
             </div>
 
-            <!-- Tab 2: LagOut Labs -->
-            <div class="console-panel" id="panel-labs">
-              <img
-                src="./assets/lagout-banner.png"
-                alt="LagOut Technologies &mdash; Work Without the Wait."
-                class="console-banner"
-              />
-              <div class="console-meta">
-                <span class="console-meta-kicker mono">In Pipeline &bull; Product 02</span>
-                <h3>LagOut Labs &mdash; Next Release</h3>
-                <p>
-                  Our next proprietary tool is in active engineering to automate everyday bottlenecks.
-                </p>
-                <div class="telemetry-strip">
-                  <div class="telemetry-cell">
-                    <span>Stage</span>
-                    <strong style="color: var(--cyan);">Active Build</strong>
-                  </div>
-                  <div class="telemetry-cell">
-                    <span>Access</span>
-                    <strong>Early List</strong>
-                  </div>
-                  <div class="telemetry-cell">
-                    <span>Target</span>
-                    <strong>Zero-Wait</strong>
-                  </div>
-                </div>
-                <a href="#products" class="console-link">
-                  Join early access below &rarr;
-                </a>
-              </div>
+            <div class="step-card">
+              <span class="step-num">Step 02 &bull; Automate</span>
+              <h4>Set rules for routine handoffs</h4>
+              <p>Define triggers for new hires, review cycles, and friction thresholds so reminders run themselves.</p>
+            </div>
+
+            <div class="step-card">
+              <span class="step-num">Step 03 &bull; Act</span>
+              <h4>Resolve bottlenecks from one queue</h4>
+              <p>Managers receive clear, prioritized prompts with one-click actions instead of digging through threads.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- PRODUCTS -->
-    <section id="products">
+    <!-- ================= 5. USE CASES / WHO IT'S FOR ================= -->
+    <section class="section" aria-labelledby="use-cases-heading">
       <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Product Studio</span>
-          <h2 class="section-title">Our Products</h2>
-          <p class="section-subtitle">
-            Proprietary software engineered in-house to remove friction and idle wait times.
-          </p>
+        <div class="section-head">
+          <span class="section-kicker">Who It&rsquo;s For</span>
+          <h2 id="use-cases-heading">Built for teams outgrowing manual coordination</h2>
+          <p>Three everyday scenarios where HumaveliOS removes operational wait times.</p>
         </div>
 
-        <div class="products-grid">
-          <!-- Card 1: Flagship Product (Live) -->
-          <article class="product-card featured spotlight-card reveal">
-            <div>
-              <div class="product-pill pill-live">
-                <span class="status-dot" aria-hidden="true"></span>
-                PRODUCT 01 &bull; LIVE
-              </div>
-
-              <div class="product-title-row">
-                <img
-                  src="./assets/humavelios-logo.png"
-                  alt="HumaveliOS Icon"
-                  class="product-app-icon"
-                />
-                <h3>HumaveliOS</h3>
-              </div>
-
-              <p>
-                Our flagship platform built to streamline operations and eliminate workflow
-                friction with zero-wait performance.
-              </p>
-
-              <!-- Official HumaveliOS Banner -->
-              <div class="product-banner-wrap">
-                <img
-                  src="./assets/humavelios-banner.png"
-                  alt="HumaveliOS &mdash; People. Work. Intelligence."
-                  class="product-banner"
-                  loading="lazy"
-                />
-              </div>
-
-              <div class="tag-row">
-                <span class="tag">People Intelligence</span>
-                <span class="tag">Workflow Engine</span>
-                <span class="tag">Zero-Wait UX</span>
-              </div>
-            </div>
-
-            <a
-              href="https://www.humavelios.cv/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="product-action"
-            >
-              Launch HumaveliOS &rarr;
-            </a>
+        <div class="cards-3">
+          <article class="info-card reveal">
+            <h3>People Ops Teams (25&ndash;250 Staff)</h3>
+            <p>
+              Replace scattered onboarding spreadsheets and manual reminder pings with repeatable,
+              tracked workflows owned by a lean HR team.
+            </p>
           </article>
 
-          <!-- Card 2: Next Product (In Pipeline) -->
-          <article class="product-card pipeline spotlight-card reveal">
-            <div>
-              <div class="product-pill pill-dev">
-                PRODUCT 02 &bull; IN DEVELOPMENT
-              </div>
-              <h3>LagOut Labs &mdash; Next Release</h3>
-              <p>
-                Currently in active development. Engineered to bring zero-lag execution to
-                everyday workflows.
-              </p>
+          <article class="info-card reveal">
+            <h3>Engineering &amp; Product Leads</h3>
+            <p>
+              Spot cross-team handoff delays and sustained overload early using clear operational
+              signals rather than end-of-quarter surprises.
+            </p>
+          </article>
 
-              <div class="labs-blueprint">
-                <div class="labs-pulse-ring" aria-hidden="true">
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                  </svg>
-                </div>
-                <div class="labs-blueprint-text">
-                  <strong>R&amp;D Pipeline &bull; Private Preview</strong>
-                  Built on Lagout&rsquo;s zero-latency core. Reserve your invite for day-one access.
-                </div>
-              </div>
+          <article class="info-card reveal">
+            <h3>Distributed &amp; Hybrid Operations</h3>
+            <p>
+              Keep asynchronous approvals, equipment provisioning, and check-ins moving across time
+              zones without waiting on status meetings.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. LAGOUT LABS (COMING SOON) ================= -->
+    <section class="section" aria-labelledby="labs-heading">
+      <div class="container">
+        <div class="labs-panel reveal">
+          <div>
+            <span class="section-kicker">LagOut Labs &bull; Product 02</span>
+            <h2 id="labs-heading" style="font-size: clamp(1.6rem, 3vw, 2.1rem); margin-bottom: 12px;">
+              Next release: lightweight workflow automation for ops teams
+            </h2>
+            <p style="color: var(--text-secondary); font-size: 0.98rem;">
+              We are building a focused utility that turns recurring internal approvals and status
+              updates into single-click actions inside the tools your team already uses. Join the
+              early-access list to test private builds and shape the v1 release.
+            </p>
+          </div>
+
+          <form class="labs-form" id="waitlistForm" action="/api/waitlist" method="POST" novalidate>
+            <!-- Honeypot spam trap -->
+            <div class="honeypot" aria-hidden="true">
+              <label for="wlWebsite">Leave this field empty</label>
+              <input type="text" id="wlWebsite" name="website" tabindex="-1" autocomplete="off" />
             </div>
 
+            <div class="form-row">
+              <label for="waitlistEmail" class="skip-link">Work email address</label>
+              <input
+                type="email"
+                id="waitlistEmail"
+                name="email"
+                class="input-field"
+                placeholder="you@company.com"
+                required
+                autocomplete="email"
+              />
+              <button type="submit" class="btn btn-primary" id="waitlistBtn">Join early access</button>
+            </div>
+
+            <label class="consent-label" for="waitlistConsent">
+              <input type="checkbox" id="waitlistConsent" name="consent" required />
+              <span>
+                I agree to receive product release updates from LagOut Technologies. Unsubscribe anytime;
+                see our <a href="./privacy.html" class="accent-text">Privacy Policy</a>.
+              </span>
+            </label>
+
+            <div class="form-status" id="waitlistStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. STUDIO PRINCIPLES ================= -->
+    <section id="studio" class="section" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Studio Principles</span>
+          <h2 id="principles-heading">How we build software at LagOut</h2>
+          <p>Three operating commitments that govern every product we ship.</p>
+        </div>
+
+        <div class="cards-3">
+          <article class="principle-card reveal">
             <div>
-              <form class="waitlist-form" id="waitlistForm">
-                <input
-                  type="email"
-                  class="waitlist-input"
-                  id="waitlistEmail"
-                  placeholder="Enter email for early access"
-                  aria-label="Email address for early access"
-                  required
-                />
-                <button type="submit" class="waitlist-btn">Notify Me</button>
-              </form>
-              <p class="waitlist-msg" id="waitlistMsg">
-                You&rsquo;re on the early-access list. We&rsquo;ll notify you at launch.
+              <h3>1. Sub-Second Interface Budget</h3>
+              <p>
+                Every screen must feel immediate. We ship lightweight web frontends without bloated
+                client bundles so routine actions never stall behind spinners.
               </p>
+            </div>
+            <div class="example-box">
+              <strong>Real Example</strong>
+              This site and our core marketing pages ship zero heavy JS frameworks, keeping payload
+              size minimal for sub-second loads on mobile networks.
+            </div>
+          </article>
+
+          <article class="principle-card reveal">
+            <div>
+              <h3>2. Automate the Handoff, Not the Human</h3>
+              <p>
+                Software should clear repetitive coordination and status chasing so people can focus
+                on judgment, coaching, and building.
+              </p>
+            </div>
+            <div class="example-box">
+              <strong>Real Example</strong>
+              HumaveliOS automatically queues manager check-ins and access checklists when a new hire
+              joins instead of relying on manual calendar reminders.
+            </div>
+          </article>
+
+          <article class="principle-card reveal">
+            <div>
+              <h3>3. Small Scoped Releases Over Bloated Suites</h3>
+              <p>
+                We ship focused v1 products that solve one operational bottleneck well, validate with
+                real users, and iterate weekly.
+              </p>
+            </div>
+            <div class="example-box">
+              <strong>Real Example</strong>
+              HumaveliOS launched around People Friction Radar and core workflows first rather than
+              delaying release for peripheral modules.
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- PRINCIPLES -->
-    <section id="principles" class="principles-section">
+    <!-- ================= 8. ABOUT / TEAM ================= -->
+    <section class="section" aria-labelledby="about-heading">
       <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Engineering Standards</span>
-          <h2 class="section-title">How We Build</h2>
-          <p class="section-subtitle">
-            Every system shipped under Lagout Technologies follows three non-negotiable standards.
-          </p>
+        <div class="section-head">
+          <span class="section-kicker">About the Studio</span>
+          <h2 id="about-heading">Why we started LagOut Technologies</h2>
+          <p>Independent product engineering focused on removing everyday workplace drag.</p>
         </div>
 
-        <div class="principles-grid">
-          <article class="principle-card spotlight-card reveal">
-            <div class="principle-top">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-                </svg>
-              </div>
-              <span class="principle-badge mono">01 // SPEED</span>
-            </div>
-            <h3>Zero-Latency Architecture</h3>
+        <div class="about-grid">
+          <div class="story-box reveal">
             <p>
-              Every Lagout product is engineered from the ground up for instant load times,
-              responsive interfaces, and uninterrupted uptime.
+              LagOut Technologies started from a simple observation: growing teams lose hours every
+              week waiting on approvals, status updates, and disconnected internal tools. Most
+              software built to fix that problem adds even more setup and administrative overhead.
             </p>
-          </article>
+            <p>
+              We operate as a product-first software studio&mdash;designing, building, and running our
+              own focused products starting with <strong>HumaveliOS</strong>. Every product is built
+              around clear defaults, fast interfaces, and practical automation.
+            </p>
+          </div>
 
-          <article class="principle-card spotlight-card reveal">
-            <div class="principle-top">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <circle cx="12" cy="12" r="3"></circle>
-                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-                </svg>
+          <div class="team-grid reveal">
+            <article class="team-card">
+              <img
+                src="./assets/lagout-profile.png"
+                alt="Founder portrait placeholder"
+                width="56"
+                height="56"
+                class="team-avatar"
+                loading="lazy"
+              />
+              <div>
+                <div class="team-name">
+                  [Founder Name] <span class="placeholder-tag">Placeholder</span>
+                </div>
+                <div class="team-role">Founder &amp; Product Engineer</div>
+                <a
+                  href="https://www.linkedin.com/in/your-linkedin-handle"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="team-link"
+                >
+                  LinkedIn Profile &rarr;
+                </a>
               </div>
-              <span class="principle-badge mono">02 // FLOW</span>
-            </div>
-            <h3>Frictionless Automation</h3>
-            <p>
-              We replace repetitive manual steps with intelligent background workflows so
-              users spend zero time waiting.
-            </p>
-          </article>
+            </article>
 
-          <article class="principle-card spotlight-card reveal">
-            <div class="principle-top">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
-                  <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
-                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
-                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
-                </svg>
+            <article class="team-card">
+              <img
+                src="./assets/lagout-profile.png"
+                alt="Team member portrait placeholder"
+                width="56"
+                height="56"
+                class="team-avatar"
+                loading="lazy"
+              />
+              <div>
+                <div class="team-name">
+                  [Co-Builder / Advisor Name] <span class="placeholder-tag">Placeholder</span>
+                </div>
+                <div class="team-role">[Role &mdash; e.g., Engineering / Design]</div>
+                <a
+                  href="https://www.linkedin.com/in/teammate-linkedin-handle"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="team-link"
+                >
+                  LinkedIn Profile &rarr;
+                </a>
               </div>
-              <span class="principle-badge mono">03 // SHIP</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. TESTIMONIALS / LOGOS (HIDDEN UNTIL REAL CONTENT) ================= -->
+    <section id="social-proof" class="section" aria-label="Customer logos and testimonials" hidden>
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Customer Proof</span>
+          <h2>Teams running on HumaveliOS</h2>
+        </div>
+        <div class="cards-3">
+          <!-- Remove the `hidden` attribute on #social-proof once verified customer quotes/logos are added -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. FAQ ACCORDION ================= -->
+    <section class="section" aria-labelledby="faq-heading">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">FAQ</span>
+          <h2 id="faq-heading">Common questions</h2>
+          <p>Straight answers on pricing, security, integrations, and support.</p>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+              <span>How is HumaveliOS priced?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              We offer transparent per-seat monthly and annual plans scaled to active workspace headcount,
+              with a guided pilot option for teams evaluating workflows before full rollout. Book a demo
+              for exact tier pricing.
             </div>
-            <h3>Relentless Execution</h3>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+              <span>How do you handle data security and access control?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              All traffic is encrypted in transit via TLS, and workspace records are separated by
+              organization with role-based permissions so managers only view data scoped to their teams.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+              <span>Which tools does HumaveliOS integrate with?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              HumaveliOS connects with common identity, calendar, and team messaging workflows via CSV
+              sync, webhooks, and REST APIs. Let us know your current HRIS and chat stack during your demo.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+              <span>Who owns our workspace data, and can we export it?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              Your organization retains full ownership of all employee and workflow data. You can export
+              structured records at any time or request complete deletion upon offboarding.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+              <span>What does onboarding and ongoing support look like?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              Every new workspace includes hands-on setup assistance from our engineering team to import
+              your directory and configure your first three automated workflows, backed by direct email
+              and shared-channel support.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 11. FINAL CTA BANNER & DEMO FORM ================= -->
+    <section id="contact" class="cta-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="cta-box reveal">
+          <div class="cta-copy">
+            <span class="section-kicker">Get Started</span>
+            <h2 id="contact-heading">Ready to remove the wait from your team&rsquo;s workflows?</h2>
             <p>
-              We build focused, production-ready products rapidly&mdash;shipping real software
-              and iterating in real time.
+              Tell us a bit about your team and current bottlenecks. We&rsquo;ll reply within one
+              business day with a tailored 20-minute HumaveliOS walkthrough.
             </p>
-          </article>
+            <p class="cta-direct">
+              Prefer direct email? Write to
+              <a href="mailto:hello@lagout.tech">hello@lagout.tech</a>.
+            </p>
+          </div>
+
+          <form class="contact-form" id="contactForm" action="/api/contact" method="POST" novalidate>
+            <!-- Honeypot spam trap -->
+            <div class="honeypot" aria-hidden="true">
+              <label for="ctCompanyUrl">Leave this field empty</label>
+              <input type="text" id="ctCompanyUrl" name="company_url" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <div class="field-group">
+              <label for="contactName">Your name</label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                class="input-field"
+                placeholder="Alex Rivera"
+                required
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="contactEmail">Work email</label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                class="input-field"
+                placeholder="alex@company.com"
+                required
+                autocomplete="email"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="contactMessage">What workflow are you looking to speed up?</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                rows="3"
+                class="input-field"
+                placeholder="e.g., Onboarding 15 new hires this quarter and tracking manager check-ins."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="contactBtn">Book a demo</button>
+            <div class="form-status" id="contactStatus" role="status" aria-live="polite"></div>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <!-- ================= FOOTER ================= -->
-  <footer id="contact" class="site-footer">
+  <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div>
           <a href="#" class="brand">
             <img
               src="./assets/lagout-profile.png"
-              alt="LagOut Logo"
-              class="brand-avatar"
+              alt="LagOut Technologies emblem"
+              width="32"
+              height="32"
+              class="brand-logo"
+              loading="lazy"
             />
-            <span class="brand-text">
-              <span>Lag<span class="text-cyan">Out</span></span>
-              <span class="brand-sub">Technologies</span>
-            </span>
+            <span>Lag<span class="accent-text">Out</span> <span class="brand-suffix">Technologies</span></span>
           </a>
           <p class="footer-tagline">Work Without the Wait.</p>
         </div>
 
-        <div class="footer-links">
-          <a href="#products">Products</a>
+        <nav class="footer-nav" aria-label="Footer links">
+          <a href="mailto:hello@lagout.tech">hello@lagout.tech</a>
           <a href="https://www.humavelios.cv/" target="_blank" rel="noopener noreferrer">HumaveliOS</a>
-          <a href="#principles">Principles</a>
-        </div>
+          <a href="https://www.linkedin.com/company/lagout-technologies" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://x.com/lagouttech" target="_blank" rel="noopener noreferrer">X (Twitter)</a>
+          <a href="https://github.com/karthikmandava93-dotcom" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
       </div>
 
       <div class="footer-bottom">
-        <a href="mailto:hello@lagout.tech" class="footer-contact">hello@lagout.tech</a>
-        <span>&copy; 2026 Lagout Technologies. All rights reserved.</span>
+        <span>&copy; 2026 LagOut Technologies. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+        </div>
       </div>
     </div>
   </footer>
 
+  <!-- Privacy-friendly Cloudflare Web Analytics placeholder: replace YOUR_CF_BEACON_TOKEN to enable -->
+  <!--
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "YOUR_CF_BEACON_TOKEN"}'></script>
+  -->
+
   <script>
-    // Mobile Menu Toggle
-    const toggle = document.getElementById("mobileToggle");
-    const menu = document.getElementById("mobileMenu");
+    (function () {
+      document.documentElement.classList.add("js-ready");
 
-    toggle.addEventListener("click", () => {
-      const isOpen = menu.classList.toggle("open");
-      toggle.setAttribute("aria-expanded", String(isOpen));
-    });
-
-    menu.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        menu.classList.remove("open");
-        toggle.setAttribute("aria-expanded", "false");
-      });
-    });
-
-    // Interactive Hero Studio Console Tabs
-    const tabs = document.querySelectorAll(".console-tab");
-    const panels = document.querySelectorAll(".console-panel");
-
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        const target = tab.dataset.tab;
-        tabs.forEach((t) => {
-          const active = t === tab;
-          t.classList.toggle("active", active);
-          t.setAttribute("aria-selected", String(active));
+      // Mobile drawer toggle
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+      if (menuBtn && mobileDrawer) {
+        menuBtn.addEventListener("click", function () {
+          const open = mobileDrawer.classList.toggle("open");
+          menuBtn.setAttribute("aria-expanded", String(open));
         });
-        panels.forEach((panel) => {
-          panel.classList.toggle("active", panel.id === `panel-${target}`);
+        mobileDrawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileDrawer.classList.remove("open");
+            menuBtn.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // Accessible FAQ accordion
+      document.querySelectorAll(".faq-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const expanded = btn.getAttribute("aria-expanded") === "true";
+          const panel = document.getElementById(btn.getAttribute("aria-controls"));
+          btn.setAttribute("aria-expanded", String(!expanded));
+          if (panel) panel.hidden = expanded;
         });
       });
-    });
 
-    // Cursor-Follow Spotlight Effect on Cards
-    document.querySelectorAll(".spotlight-card").forEach((card) => {
-      card.addEventListener("mousemove", (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
-        card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
-      });
-    });
-
-    // Scroll Reveal for Cards
-    const revealEls = document.querySelectorAll(".reveal");
-    const revealObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            revealObserver.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12 }
-    );
-    revealEls.forEach((el) => revealObserver.observe(el));
-
-    // Active Navbar Link Highlighting
-    const sections = document.querySelectorAll("section[id], footer[id]");
-    const navLinks = document.querySelectorAll(".nav-links a");
-
-    const navObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            navLinks.forEach((link) => {
-              link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+      // Subtle IntersectionObserver reveal (respects prefers-reduced-motion via CSS)
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
             });
+          },
+          { threshold: 0.1 }
+        );
+        document.querySelectorAll(".reveal").forEach(function (el) {
+          observer.observe(el);
+        });
+      }
+
+      // Helper to submit forms to Cloudflare Pages Functions (/api/waitlist, /api/contact)
+      function wireAsyncForm(formId, statusId, btnId, defaultLabel, buildPayload) {
+        const form = document.getElementById(formId);
+        const statusEl = document.getElementById(statusId);
+        const submitBtn = document.getElementById(btnId);
+        if (!form || !statusEl || !submitBtn) return;
+
+        form.addEventListener("submit", async function (e) {
+          e.preventDefault();
+          statusEl.className = "form-status";
+          statusEl.textContent = "";
+
+          const result = buildPayload(form);
+          if (result.error) {
+            statusEl.className = "form-status error";
+            statusEl.textContent = result.error;
+            return;
+          }
+
+          submitBtn.disabled = true;
+          submitBtn.textContent = "Sending...";
+
+          try {
+            const res = await fetch(form.action, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", Accept: "application/json" },
+              body: JSON.stringify(result.payload)
+            });
+            const data = await res.json().catch(function () {
+              return {};
+            });
+
+            if (!res.ok) {
+              throw new Error(data.error || "Submission failed. Please email hello@lagout.tech.");
+            }
+
+            statusEl.className = "form-status success";
+            statusEl.textContent = data.message || result.successMessage;
+            form.reset();
+          } catch (err) {
+            statusEl.className = "form-status error";
+            statusEl.textContent = err.message || "Network error. Please email hello@lagout.tech.";
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = defaultLabel;
           }
         });
-      },
-      { rootMargin: "-40% 0px -50% 0px" }
-    );
-    sections.forEach((sec) => navObserver.observe(sec));
+      }
 
-    // Waitlist Form Handler
-    const waitlistForm = document.getElementById("waitlistForm");
-    const waitlistEmail = document.getElementById("waitlistEmail");
-    const waitlistMsg = document.getElementById("waitlistMsg");
+      // LagOut Labs early-access form
+      wireAsyncForm("waitlistForm", "waitlistStatus", "waitlistBtn", "Join early access", function (form) {
+        const email = form.email.value.trim();
+        const consent = form.consent.checked;
+        const honeypot = form.website.value;
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          return { error: "Please enter a valid work email address." };
+        }
+        if (!consent) {
+          return { error: "Please check the consent box so we can send you launch updates." };
+        }
+        return {
+          payload: { email: email, consent: consent, website: honeypot },
+          successMessage: "You are on the LagOut Labs early-access list."
+        };
+      });
 
-    waitlistForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      if (!waitlistEmail.value.trim()) return;
-      waitlistMsg.style.display = "block";
-      waitlistEmail.value = "";
-    });
+      // Book a demo / Contact form
+      wireAsyncForm("contactForm", "contactStatus", "contactBtn", "Book a demo", function (form) {
+        const name = form.name.value.trim();
+        const email = form.email.value.trim();
+        const message = form.message.value.trim();
+        const honeypot = form.company_url.value;
+        if (!name) return { error: "Please enter your name." };
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          return { error: "Please enter a valid work email address." };
+        }
+        if (!message) return { error: "Please share a short note on the workflow you want to improve." };
+        return {
+          payload: { name: name, email: email, message: message, company_url: honeypot },
+          successMessage: "Request received. We will reply within one business day."
+        };
+      });
+    })();
   </script>
 </body>
 </html>
