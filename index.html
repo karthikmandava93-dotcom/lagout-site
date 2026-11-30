@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LagOut Technologies â€” Work Without the Wait.</title>
+  <title>LagOut Technologies &mdash; Work Without the Wait.</title>
   <meta
     name="description"
     content="Lagout Technologies is a product-first software studio building fast, frictionless software products led by HumaveliOS."
@@ -16,45 +16,45 @@
   <!-- Open Graph / Social Preview Meta Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lagoutsite.pages.dev/" />
-  <meta property="og:title" content="LagOut Technologies â€” Work Without the Wait." />
+  <meta property="og:title" content="LagOut Technologies &mdash; Work Without the Wait." />
   <meta
     property="og:description"
-    content="A product-first software studio engineering fast, frictionless software productsâ€”led by HumaveliOS."
+    content="A product-first software studio engineering fast, frictionless software products&mdash;led by HumaveliOS."
   />
   <meta property="og:image" content="https://lagoutsite.pages.dev/assets/lagout-banner.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="LagOut Technologies â€” Work Without the Wait." />
+  <meta name="twitter:title" content="LagOut Technologies &mdash; Work Without the Wait." />
   <meta
     name="twitter:description"
-    content="A product-first software studio engineering fast, frictionless software productsâ€”led by HumaveliOS."
+    content="A product-first software studio engineering fast, frictionless software products&mdash;led by HumaveliOS."
   />
   <meta name="twitter:image" content="https://lagoutsite.pages.dev/assets/lagout-banner.png" />
-  <meta name="theme-color" content="#050507" />
+  <meta name="theme-color" content="#04060b" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <style>
     :root {
-      --bg-base: #050507;
-      --bg-elevated: #0b0c10;
-      --bg-card: rgba(17, 19, 24, 0.78);
+      --bg-base: #04060b;
+      --bg-surface: #090d16;
+      --bg-card: rgba(13, 18, 30, 0.72);
       --border-subtle: rgba(255, 255, 255, 0.08);
-      --border-hover: rgba(255, 255, 255, 0.16);
-      --border-cyan: rgba(56, 189, 248, 0.32);
-      --text-primary: #fafafa;
-      --text-secondary: #a1a1aa;
-      --text-muted: #71717a;
+      --border-hover: rgba(56, 189, 248, 0.32);
+      --text-primary: #f8fafc;
+      --text-secondary: #94a3b8;
+      --text-muted: #64748b;
       --cyan: #38bdf8;
       --cyan-bright: #7dd3fc;
-      --cyan-tint: rgba(56, 189, 248, 0.1);
+      --indigo: #818cf8;
       --emerald: #34d399;
-      --radius-lg: 18px;
+      --radius-xl: 20px;
+      --radius-lg: 16px;
       --radius-md: 10px;
-      --max-width: 1100px;
+      --max-width: 1120px;
     }
 
     *,
@@ -78,15 +78,12 @@
       min-height: 100vh;
       line-height: 1.6;
       background-color: var(--bg-base);
-      background-image:
-        radial-gradient(ellipse 70% 45% at 50% -12%, rgba(56, 189, 248, 0.15), transparent 65%),
-        radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1px);
-      background-size: 100% 100%, 28px 28px;
       overflow-x: hidden;
+      position: relative;
     }
 
     ::selection {
-      background: rgba(56, 189, 248, 0.28);
+      background: rgba(56, 189, 248, 0.3);
       color: #ffffff;
     }
 
@@ -100,10 +97,94 @@
       max-width: var(--max-width);
       margin: 0 auto;
       padding: 0 24px;
+      position: relative;
+      z-index: 2;
     }
 
     .text-cyan {
       color: var(--cyan);
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+
+    /* ================= AMBIENT BACKGROUND ================= */
+    .bg-stage {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .bg-grid {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.032) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.032) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse 80% 60% at 50% 15%, #000 35%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 15%, #000 35%, transparent 100%);
+    }
+
+    .aurora-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      opacity: 0.55;
+      animation: floatOrb 14s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 640px;
+      height: 360px;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.28), rgba(14, 165, 233, 0.05) 70%);
+    }
+
+    .orb-2 {
+      width: 420px;
+      height: 420px;
+      top: 240px;
+      right: -120px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.16), transparent 70%);
+      animation-delay: -5s;
+    }
+
+    .orb-3 {
+      width: 380px;
+      height: 380px;
+      top: 520px;
+      left: -140px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.12), transparent 70%);
+      animation-delay: -9s;
+    }
+
+    @keyframes floatOrb {
+      0% {
+        transform: translate3d(-50%, 0, 0) scale(1);
+      }
+      100% {
+        transform: translate3d(-48%, 24px, 0) scale(1.06);
+      }
+    }
+
+    .orb-2,
+    .orb-3 {
+      animation-name: floatSideOrb;
+    }
+
+    @keyframes floatSideOrb {
+      0% {
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+      100% {
+        transform: translate3d(18px, -22px, 0) scale(1.08);
+      }
     }
 
     /* ================= HEADER ================= */
@@ -111,7 +192,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(5, 5, 7, 0.78);
+      background: rgba(4, 6, 11, 0.72);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--border-subtle);
@@ -121,27 +202,27 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 68px;
+      height: 70px;
       gap: 20px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      font-size: 1.12rem;
+      gap: 11px;
+      font-size: 1.14rem;
       font-weight: 800;
       letter-spacing: -0.025em;
       white-space: nowrap;
     }
 
     .brand-avatar {
-      width: 32px;
-      height: 32px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
       object-fit: cover;
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.25);
     }
 
     .brand-text {
@@ -152,9 +233,8 @@
 
     .brand-sub {
       font-weight: 500;
-      color: var(--text-muted);
+      color: var(--text-secondary);
       font-size: 0.92rem;
-      letter-spacing: -0.01em;
     }
 
     .nav-links {
@@ -170,7 +250,7 @@
       color: var(--text-secondary);
       transition: color 0.2s ease;
       position: relative;
-      padding: 4px 0;
+      padding: 6px 0;
     }
 
     .nav-links a:hover,
@@ -183,34 +263,35 @@
       position: absolute;
       left: 0;
       right: 0;
-      bottom: -2px;
+      bottom: 0;
       height: 2px;
       border-radius: 2px;
       background: var(--cyan);
-      box-shadow: 0 0 8px rgba(56, 189, 248, 0.7);
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
     }
 
     .status-badge {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 5px 13px;
+      padding: 6px 14px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid var(--border-subtle);
+      background: rgba(56, 189, 248, 0.07);
+      border: 1px solid rgba(56, 189, 248, 0.24);
       font-size: 0.76rem;
       font-weight: 600;
-      color: var(--text-secondary);
+      color: var(--cyan-bright);
       white-space: nowrap;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
 
     .status-dot {
-      width: 6px;
-      height: 6px;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: var(--cyan);
       box-shadow: 0 0 10px var(--cyan);
-      animation: pulse 2.2s infinite;
+      animation: pulse 2s infinite;
     }
 
     @keyframes pulse {
@@ -219,14 +300,14 @@
         transform: scale(1);
       }
       50% {
-        opacity: 0.4;
-        transform: scale(0.82);
+        opacity: 0.35;
+        transform: scale(0.8);
       }
     }
 
     .mobile-toggle {
       display: none;
-      background: rgba(255, 255, 255, 0.03);
+      background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-subtle);
       color: var(--text-primary);
       width: 38px;
@@ -243,7 +324,7 @@
       gap: 14px;
       padding: 16px 24px 22px;
       border-top: 1px solid var(--border-subtle);
-      background: rgba(5, 5, 7, 0.96);
+      background: rgba(4, 6, 11, 0.96);
     }
 
     .mobile-menu.open {
@@ -257,45 +338,61 @@
       padding: 4px 0;
     }
 
-    .mobile-menu a:hover {
-      color: var(--text-primary);
-    }
-
     /* ================= HERO ================= */
     .hero {
-      padding: 116px 0 92px;
+      padding: 72px 0 64px;
       text-align: center;
     }
 
     .hero-inner {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
     }
 
-    .hero h1 {
-      font-size: clamp(2.75rem, 6.2vw, 4.6rem);
-      font-weight: 800;
-      line-height: 1.05;
-      letter-spacing: -0.04em;
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-secondary);
       margin-bottom: 24px;
-      background: linear-gradient(180deg, #ffffff 30%, #a1a1aa 100%);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .hero-eyebrow strong {
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.85rem, 6.4vw, 4.8rem);
+      font-weight: 800;
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+      margin-bottom: 22px;
+      background: linear-gradient(180deg, #ffffff 35%, #cbd5e1 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .hero h1 .text-cyan {
-      background: linear-gradient(135deg, #7dd3fc 0%, #38bdf8 55%, #0ea5e9 100%);
+      background: linear-gradient(135deg, #bae6fd 0%, #38bdf8 50%, #0284c7 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .hero p {
-      font-size: clamp(1.04rem, 1.9vw, 1.2rem);
+      font-size: clamp(1.03rem, 1.85vw, 1.18rem);
       color: var(--text-secondary);
-      max-width: 620px;
-      margin: 0 auto 42px;
+      max-width: 640px;
+      margin: 0 auto 34px;
       line-height: 1.65;
     }
 
@@ -305,6 +402,7 @@
       justify-content: center;
       gap: 14px;
       flex-wrap: wrap;
+      margin-bottom: 48px;
     }
 
     .btn {
@@ -312,7 +410,7 @@
       align-items: center;
       justify-content: center;
       gap: 8px;
-      padding: 12px 26px;
+      padding: 13px 26px;
       border-radius: var(--radius-md);
       font-size: 0.94rem;
       font-weight: 600;
@@ -322,38 +420,224 @@
     }
 
     .btn-primary {
-      background: var(--cyan);
+      background: linear-gradient(180deg, #7dd3fc 0%, #38bdf8 100%);
       color: #030712;
-      border: 1px solid rgba(125, 211, 252, 0.5);
-      box-shadow: 0 0 28px rgba(56, 189, 248, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      border: 1px solid rgba(186, 230, 253, 0.7);
+      box-shadow: 0 0 32px rgba(56, 189, 248, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.65);
     }
 
     .btn-primary:hover {
-      background: var(--cyan-bright);
-      transform: translateY(-1px);
-      box-shadow: 0 6px 32px rgba(56, 189, 248, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 36px rgba(56, 189, 248, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.8);
     }
 
     .btn-secondary {
-      background: rgba(255, 255, 255, 0.03);
+      background: rgba(255, 255, 255, 0.04);
       color: var(--text-primary);
       border: 1px solid var(--border-subtle);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
     }
 
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.07);
-      border-color: var(--border-hover);
-      transform: translateY(-1px);
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+
+    /* ================= INTERACTIVE STUDIO CONSOLE (ABOVE THE FOLD) ================= */
+    .studio-console {
+      max-width: 920px;
+      margin: 0 auto;
+      border-radius: var(--radius-xl);
+      background: rgba(11, 15, 26, 0.82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      box-shadow:
+        0 24px 70px -20px rgba(0, 0, 0, 0.85),
+        0 0 50px -15px rgba(56, 189, 248, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+      text-align: left;
+    }
+
+    .console-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      background: rgba(255, 255, 255, 0.025);
+      border-bottom: 1px solid var(--border-subtle);
+      flex-wrap: wrap;
+    }
+
+    .console-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .console-dots span {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .console-dots span:first-child {
+      background: rgba(56, 189, 248, 0.7);
+    }
+
+    .console-tabs {
+      display: inline-flex;
+      gap: 6px;
+      background: rgba(4, 6, 11, 0.65);
+      padding: 4px;
+      border-radius: 9px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .console-tab {
+      background: transparent;
+      border: none;
+      color: var(--text-secondary);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.74rem;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .console-tab:hover {
+      color: var(--text-primary);
+    }
+
+    .console-tab.active {
+      background: rgba(56, 189, 248, 0.14);
+      color: var(--cyan-bright);
+      box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.32);
+    }
+
+    .console-ping {
+      font-size: 0.73rem;
+      color: var(--emerald);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .console-body {
+      padding: 24px;
+    }
+
+    .console-panel {
+      display: none;
+      animation: fadePanel 0.28s ease;
+    }
+
+    .console-panel.active {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @keyframes fadePanel {
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .console-banner {
+      width: 100%;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      display: block;
+      box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.8);
+    }
+
+    .console-meta-kicker {
+      font-size: 0.72rem;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .console-meta h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .console-meta p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      max-width: none;
+      line-height: 1.6;
+    }
+
+    .telemetry-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .telemetry-cell {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .telemetry-cell span {
+      display: block;
+      font-size: 0.66rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .telemetry-cell strong {
+      font-size: 0.82rem;
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .console-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--cyan);
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .console-link:hover {
+      color: var(--cyan-bright);
+      transform: translateX(3px);
     }
 
     /* ================= SECTIONS ================= */
     section {
-      padding: 88px 0;
+      padding: 84px 0;
     }
 
     .section-header {
-      margin-bottom: 44px;
+      margin-bottom: 42px;
     }
 
     .section-kicker {
@@ -367,7 +651,7 @@
     }
 
     .section-title {
-      font-size: clamp(1.75rem, 3.2vw, 2.3rem);
+      font-size: clamp(1.8rem, 3.3vw, 2.4rem);
       font-weight: 800;
       letter-spacing: -0.03em;
       margin-bottom: 10px;
@@ -376,15 +660,15 @@
 
     .section-subtitle {
       color: var(--text-secondary);
-      max-width: 540px;
+      max-width: 560px;
       font-size: 0.98rem;
     }
 
-    /* ================= SCROLL REVEAL ================= */
+    /* ================= SCROLL REVEAL & SPOTLIGHT CARDS ================= */
     .reveal {
       opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.55s ease, transform 0.55s ease;
+      transform: translateY(18px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
     }
 
     .reveal.visible {
@@ -392,52 +676,71 @@
       transform: translateY(0);
     }
 
+    .spotlight-card {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(
+        420px circle at var(--mouse-x, 50%) var(--mouse-y, 0%),
+        rgba(56, 189, 248, 0.12),
+        transparent 60%
+      );
+      opacity: 0;
+      transition: opacity 0.35s ease;
+      pointer-events: none;
+    }
+
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
     /* ================= PRODUCTS ================= */
     .products-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      gap: 24px;
     }
 
     .product-card {
-      position: relative;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      padding: 30px;
-      border-radius: var(--radius-lg);
+      padding: 32px;
+      border-radius: var(--radius-xl);
       background: var(--bg-card);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       border: 1px solid var(--border-subtle);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07);
       transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
     }
 
     .product-card.featured {
-      border-color: var(--border-cyan);
-      background: linear-gradient(165deg, rgba(56, 189, 248, 0.08) 0%, rgba(17, 19, 24, 0.88) 46%);
+      border-color: rgba(56, 189, 248, 0.35);
+      background: linear-gradient(160deg, rgba(56, 189, 248, 0.09) 0%, rgba(13, 18, 30, 0.88) 48%);
       box-shadow:
-        inset 0 1px 0 rgba(56, 189, 248, 0.25),
-        0 20px 50px -24px rgba(56, 189, 248, 0.25);
+        inset 0 1px 0 rgba(56, 189, 248, 0.3),
+        0 20px 55px -24px rgba(56, 189, 248, 0.28);
     }
 
     .product-card.featured:hover {
-      border-color: rgba(56, 189, 248, 0.6);
-      transform: translateY(-3px);
-      box-shadow:
-        inset 0 1px 0 rgba(56, 189, 248, 0.35),
-        0 24px 60px -22px rgba(56, 189, 248, 0.35);
+      border-color: rgba(56, 189, 248, 0.65);
+      transform: translateY(-4px);
     }
 
     .product-card.pipeline {
-      background: rgba(11, 12, 16, 0.65);
-      border: 1px dashed rgba(255, 255, 255, 0.14);
-      box-shadow: none;
+      background: linear-gradient(160deg, rgba(99, 102, 241, 0.05) 0%, rgba(10, 14, 24, 0.78) 55%);
+      border: 1px dashed rgba(148, 163, 184, 0.22);
     }
 
     .product-card.pipeline:hover {
-      border-color: rgba(255, 255, 255, 0.24);
+      border-color: rgba(56, 189, 248, 0.35);
+      transform: translateY(-4px);
     }
 
     .product-pill {
@@ -455,15 +758,15 @@
     }
 
     .pill-live {
-      background: rgba(56, 189, 248, 0.1);
+      background: rgba(56, 189, 248, 0.12);
       color: var(--cyan);
-      border: 1px solid rgba(56, 189, 248, 0.3);
+      border: 1px solid rgba(56, 189, 248, 0.35);
     }
 
     .pill-dev {
-      background: rgba(255, 255, 255, 0.04);
-      color: var(--text-secondary);
-      border: 1px solid var(--border-subtle);
+      background: rgba(129, 140, 248, 0.1);
+      color: #a5b4fc;
+      border: 1px solid rgba(129, 140, 248, 0.28);
     }
 
     .product-title-row {
@@ -474,11 +777,11 @@
     }
 
     .product-app-icon {
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 10px;
       object-fit: cover;
-      border: 1px solid rgba(56, 189, 248, 0.28);
+      border: 1px solid rgba(56, 189, 248, 0.32);
       background: #060b1d;
     }
 
@@ -504,7 +807,7 @@
     .product-banner-wrap {
       border-radius: 12px;
       overflow: hidden;
-      border: 1px solid rgba(56, 189, 248, 0.2);
+      border: 1px solid rgba(56, 189, 248, 0.24);
       background: #030a1c;
       margin-bottom: 20px;
     }
@@ -514,11 +817,52 @@
       width: 100%;
       height: auto;
       object-fit: cover;
-      transition: transform 0.35s ease;
+      transition: transform 0.4s ease;
     }
 
     .product-card.featured:hover .product-banner {
-      transform: scale(1.02);
+      transform: scale(1.025);
+    }
+
+    /* Blueprint Radar Visual for Product 02 */
+    .labs-blueprint {
+      border-radius: 12px;
+      border: 1px solid rgba(129, 140, 248, 0.2);
+      background:
+        radial-gradient(circle at 50% 50%, rgba(56, 189, 248, 0.1), transparent 68%),
+        #060913;
+      padding: 20px;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .labs-pulse-ring {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--cyan);
+      background: rgba(56, 189, 248, 0.08);
+      box-shadow: 0 0 24px rgba(56, 189, 248, 0.22);
+      flex-shrink: 0;
+    }
+
+    .labs-blueprint-text {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .labs-blueprint-text strong {
+      display: block;
+      color: var(--text-primary);
+      font-size: 0.88rem;
+      margin-bottom: 2px;
     }
 
     .tag-row {
@@ -531,7 +875,7 @@
     .tag {
       font-size: 0.75rem;
       font-weight: 500;
-      color: #d4d4d8;
+      color: #cbd5e1;
       background: rgba(255, 255, 255, 0.04);
       border: 1px solid var(--border-subtle);
       padding: 4px 10px;
@@ -543,20 +887,20 @@
       align-items: center;
       gap: 8px;
       width: fit-content;
-      padding: 11px 20px;
+      padding: 12px 22px;
       border-radius: var(--radius-md);
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       font-weight: 600;
       background: var(--text-primary);
-      color: #050507;
+      color: #04060b;
       transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
     }
 
     .product-action:hover {
       background: var(--cyan);
       color: #030712;
-      transform: translateX(2px);
-      box-shadow: 0 0 24px rgba(56, 189, 248, 0.35);
+      transform: translateX(3px);
+      box-shadow: 0 0 28px rgba(56, 189, 248, 0.4);
     }
 
     /* Waitlist Form */
@@ -564,15 +908,14 @@
       display: flex;
       gap: 8px;
       flex-wrap: wrap;
-      margin-top: 8px;
     }
 
     .waitlist-input {
       flex: 1 1 200px;
-      padding: 10px 14px;
+      padding: 11px 14px;
       border-radius: var(--radius-md);
       border: 1px solid var(--border-subtle);
-      background: #07080b;
+      background: rgba(4, 6, 11, 0.85);
       color: var(--text-primary);
       font-family: inherit;
       font-size: 0.88rem;
@@ -582,7 +925,7 @@
 
     .waitlist-input:focus {
       border-color: var(--cyan);
-      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.12);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.14);
     }
 
     .waitlist-input::placeholder {
@@ -590,21 +933,20 @@
     }
 
     .waitlist-btn {
-      padding: 10px 18px;
+      padding: 11px 18px;
       border-radius: var(--radius-md);
-      border: 1px solid var(--border-subtle);
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text-primary);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--cyan-bright);
       font-family: inherit;
       font-size: 0.88rem;
       font-weight: 600;
       cursor: pointer;
-      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
     .waitlist-btn:hover {
       background: var(--cyan);
-      border-color: var(--cyan);
       color: #030712;
     }
 
@@ -623,39 +965,54 @@
     .principles-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 20px;
+      gap: 22px;
     }
 
     .principle-card {
-      padding: 28px;
-      border-radius: var(--radius-lg);
+      padding: 30px;
+      border-radius: var(--radius-xl);
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
-      transition: border-color 0.22s ease, transform 0.22s ease, background-color 0.22s ease;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+      transition: border-color 0.22s ease, transform 0.22s ease;
     }
 
     .principle-card:hover {
       border-color: var(--border-hover);
-      background: rgba(24, 27, 34, 0.86);
-      transform: translateY(-2px);
+      transform: translateY(-3px);
+    }
+
+    .principle-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 22px;
     }
 
     .icon-box {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      background: var(--cyan-tint);
-      border: 1px solid rgba(56, 189, 248, 0.22);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.28);
       color: var(--cyan);
-      margin-bottom: 20px;
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.15);
+    }
+
+    .principle-badge {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      padding: 4px 9px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
     }
 
     .principle-card h3 {
-      font-size: 1.12rem;
+      font-size: 1.15rem;
       font-weight: 700;
       letter-spacing: -0.02em;
       margin-bottom: 10px;
@@ -663,7 +1020,7 @@
     }
 
     .principle-card p {
-      font-size: 0.92rem;
+      font-size: 0.93rem;
       color: var(--text-secondary);
       line-height: 1.65;
     }
@@ -671,8 +1028,10 @@
     /* ================= FOOTER ================= */
     .site-footer {
       border-top: 1px solid var(--border-subtle);
-      padding: 52px 0 44px;
-      background: rgba(5, 5, 7, 0.85);
+      padding: 54px 0 44px;
+      background: rgba(4, 6, 11, 0.9);
+      position: relative;
+      z-index: 2;
     }
 
     .footer-top {
@@ -693,7 +1052,7 @@
     .footer-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 26px;
       flex-wrap: wrap;
     }
 
@@ -705,7 +1064,7 @@
     }
 
     .footer-links a:hover {
-      color: var(--text-primary);
+      color: var(--cyan);
     }
 
     .footer-bottom {
@@ -733,7 +1092,8 @@
     /* ================= RESPONSIVE ================= */
     @media (max-width: 900px) {
       .principles-grid,
-      .products-grid {
+      .products-grid,
+      .console-panel.active {
         grid-template-columns: 1fr;
       }
     }
@@ -749,7 +1109,7 @@
       }
 
       .hero {
-        padding: 84px 0 68px;
+        padding: 54px 0 48px;
       }
 
       section {
@@ -759,10 +1119,22 @@
       .product-card {
         padding: 24px;
       }
+
+      .telemetry-strip {
+        grid-template-columns: 1fr;
+      }
     }
   </style>
 </head>
 <body>
+  <!-- Ambient Animated Stage -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+  </div>
+
   <!-- ================= HEADER ================= -->
   <header class="site-header">
     <div class="container nav-bar">
@@ -821,14 +1193,115 @@
     <!-- HERO -->
     <section class="hero">
       <div class="container hero-inner">
+        <div class="hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Product-First Software Studio &bull; <strong>HumaveliOS Live</strong></span>
+        </div>
+
         <h1>Work Without <span class="text-cyan">the Wait.</span></h1>
         <p>
           We engineer fast, frictionless software products that eliminate operational lag
-          and manual bottlenecksâ€”built for speed, reliability, and scale.
+          and manual bottlenecks&mdash;built for speed, reliability, and scale.
         </p>
+
         <div class="hero-actions">
           <a href="#products" class="btn btn-primary">Explore Products</a>
           <a href="#principles" class="btn btn-secondary">Our Principles</a>
+        </div>
+
+        <!-- Interactive Studio Preview Console (Visible Above the Fold) -->
+        <div class="studio-console">
+          <div class="console-bar">
+            <div class="console-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+
+            <div class="console-tabs" role="tablist" aria-label="Studio Product Preview">
+              <button class="console-tab active" role="tab" aria-selected="true" data-tab="humavelios">
+                01. HumaveliOS [LIVE]
+              </button>
+              <button class="console-tab" role="tab" aria-selected="false" data-tab="labs">
+                02. LagOut Labs [IN DEV]
+              </button>
+            </div>
+
+            <div class="console-ping mono">
+              <span>&#9679;</span> ZERO-WAIT RUNTIME
+            </div>
+          </div>
+
+          <div class="console-body">
+            <!-- Tab 1: HumaveliOS -->
+            <div class="console-panel active" id="panel-humavelios">
+              <img
+                src="./assets/humavelios-banner.png"
+                alt="HumaveliOS &mdash; People. Work. Intelligence."
+                class="console-banner"
+              />
+              <div class="console-meta">
+                <span class="console-meta-kicker mono">Flagship Release &bull; Product 01</span>
+                <h3>HumaveliOS</h3>
+                <p>
+                  People, work, and operational intelligence unified in a zero-wait workspace.
+                </p>
+                <div class="telemetry-strip">
+                  <div class="telemetry-cell">
+                    <span>State</span>
+                    <strong style="color: var(--emerald);">Live Prod</strong>
+                  </div>
+                  <div class="telemetry-cell">
+                    <span>Core</span>
+                    <strong>Friction Radar</strong>
+                  </div>
+                  <div class="telemetry-cell">
+                    <span>Speed</span>
+                    <strong>Zero-Lag</strong>
+                  </div>
+                </div>
+                <a
+                  href="https://www.humavelios.cv/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="console-link"
+                >
+                  Open humavelios.cv &rarr;
+                </a>
+              </div>
+            </div>
+
+            <!-- Tab 2: LagOut Labs -->
+            <div class="console-panel" id="panel-labs">
+              <img
+                src="./assets/lagout-banner.png"
+                alt="LagOut Technologies &mdash; Work Without the Wait."
+                class="console-banner"
+              />
+              <div class="console-meta">
+                <span class="console-meta-kicker mono">In Pipeline &bull; Product 02</span>
+                <h3>LagOut Labs &mdash; Next Release</h3>
+                <p>
+                  Our next proprietary tool is in active engineering to automate everyday bottlenecks.
+                </p>
+                <div class="telemetry-strip">
+                  <div class="telemetry-cell">
+                    <span>Stage</span>
+                    <strong style="color: var(--cyan);">Active Build</strong>
+                  </div>
+                  <div class="telemetry-cell">
+                    <span>Access</span>
+                    <strong>Early List</strong>
+                  </div>
+                  <div class="telemetry-cell">
+                    <span>Target</span>
+                    <strong>Zero-Wait</strong>
+                  </div>
+                </div>
+                <a href="#products" class="console-link">
+                  Join early access below &rarr;
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -846,7 +1319,7 @@
 
         <div class="products-grid">
           <!-- Card 1: Flagship Product (Live) -->
-          <article class="product-card featured reveal">
+          <article class="product-card featured spotlight-card reveal">
             <div>
               <div class="product-pill pill-live">
                 <span class="status-dot" aria-hidden="true"></span>
@@ -871,7 +1344,7 @@
               <div class="product-banner-wrap">
                 <img
                   src="./assets/humavelios-banner.png"
-                  alt="HumaveliOS â€” People. Work. Intelligence."
+                  alt="HumaveliOS &mdash; People. Work. Intelligence."
                   class="product-banner"
                   loading="lazy"
                 />
@@ -895,7 +1368,7 @@
           </article>
 
           <!-- Card 2: Next Product (In Pipeline) -->
-          <article class="product-card pipeline reveal">
+          <article class="product-card pipeline spotlight-card reveal">
             <div>
               <div class="product-pill pill-dev">
                 PRODUCT 02 &bull; IN DEVELOPMENT
@@ -905,6 +1378,18 @@
                 Currently in active development. Engineered to bring zero-lag execution to
                 everyday workflows.
               </p>
+
+              <div class="labs-blueprint">
+                <div class="labs-pulse-ring" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                  </svg>
+                </div>
+                <div class="labs-blueprint-text">
+                  <strong>R&amp;D Pipeline &bull; Private Preview</strong>
+                  Built on Lagout&rsquo;s zero-latency core. Reserve your invite for day-one access.
+                </div>
+              </div>
             </div>
 
             <div>
@@ -920,7 +1405,7 @@
                 <button type="submit" class="waitlist-btn">Notify Me</button>
               </form>
               <p class="waitlist-msg" id="waitlistMsg">
-                You're on the early-access list. We'll notify you at launch.
+                You&rsquo;re on the early-access list. We&rsquo;ll notify you at launch.
               </p>
             </div>
           </article>
@@ -940,11 +1425,14 @@
         </div>
 
         <div class="principles-grid">
-          <article class="principle-card reveal">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
-              </svg>
+          <article class="principle-card spotlight-card reveal">
+            <div class="principle-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                </svg>
+              </div>
+              <span class="principle-badge mono">01 // SPEED</span>
             </div>
             <h3>Zero-Latency Architecture</h3>
             <p>
@@ -953,12 +1441,15 @@
             </p>
           </article>
 
-          <article class="principle-card reveal">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="12" r="3"></circle>
-                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-              </svg>
+          <article class="principle-card spotlight-card reveal">
+            <div class="principle-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3"></circle>
+                  <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                </svg>
+              </div>
+              <span class="principle-badge mono">02 // FLOW</span>
             </div>
             <h3>Frictionless Automation</h3>
             <p>
@@ -967,18 +1458,21 @@
             </p>
           </article>
 
-          <article class="principle-card reveal">
-            <div class="icon-box" aria-hidden="true">
-              <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
-                <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
-                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
-                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
-              </svg>
+          <article class="principle-card spotlight-card reveal">
+            <div class="principle-top">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                  <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                </svg>
+              </div>
+              <span class="principle-badge mono">03 // SHIP</span>
             </div>
             <h3>Relentless Execution</h3>
             <p>
-              We build focused, production-ready products rapidlyâ€”shipping real software
+              We build focused, production-ready products rapidly&mdash;shipping real software
               and iterating in real time.
             </p>
           </article>
@@ -1021,6 +1515,7 @@
   </footer>
 
   <script>
+    // Mobile Menu Toggle
     const toggle = document.getElementById("mobileToggle");
     const menu = document.getElementById("mobileMenu");
 
@@ -1036,6 +1531,34 @@
       });
     });
 
+    // Interactive Hero Studio Console Tabs
+    const tabs = document.querySelectorAll(".console-tab");
+    const panels = document.querySelectorAll(".console-panel");
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const target = tab.dataset.tab;
+        tabs.forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle("active", active);
+          t.setAttribute("aria-selected", String(active));
+        });
+        panels.forEach((panel) => {
+          panel.classList.toggle("active", panel.id === `panel-${target}`);
+        });
+      });
+    });
+
+    // Cursor-Follow Spotlight Effect on Cards
+    document.querySelectorAll(".spotlight-card").forEach((card) => {
+      card.addEventListener("mousemove", (e) => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+        card.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
+      });
+    });
+
+    // Scroll Reveal for Cards
     const revealEls = document.querySelectorAll(".reveal");
     const revealObserver = new IntersectionObserver(
       (entries) => {
@@ -1046,10 +1569,11 @@
           }
         });
       },
-      { threshold: 0.15 }
+      { threshold: 0.12 }
     );
     revealEls.forEach((el) => revealObserver.observe(el));
 
+    // Active Navbar Link Highlighting
     const sections = document.querySelectorAll("section[id], footer[id]");
     const navLinks = document.querySelectorAll(".nav-links a");
 
@@ -1067,6 +1591,7 @@
     );
     sections.forEach((sec) => navObserver.observe(sec));
 
+    // Waitlist Form Handler
     const waitlistForm = document.getElementById("waitlistForm");
     const waitlistEmail = document.getElementById("waitlistEmail");
     const waitlistMsg = document.getElementById("waitlistMsg");
