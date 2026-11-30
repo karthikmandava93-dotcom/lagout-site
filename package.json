@@ -1,0 +1,12 @@
+{
+  "name": "lagout-technologies-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "LagOut Technologies marketing site and Cloudflare Pages Functions",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs"
+  }
+}
+
