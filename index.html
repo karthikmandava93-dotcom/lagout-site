@@ -8,6 +8,30 @@
     name="description"
     content="Lagout Technologies is a product-first software studio building fast, frictionless software products led by HumaveliOS."
   />
+
+  <!-- Custom Inline SVG Favicon (LO Monogram) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070d19'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-opacity='0.35' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Inter,system-ui,sans-serif' font-weight='800' font-size='26' letter-spacing='-1'%3E%3Ctspan fill='%23f8fafc'%3EL%3C/tspan%3E%3Ctspan fill='%2338bdf8'%3EO%3C/tspan%3E%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Open Graph / Social Preview Meta Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lagoutsite.pages.dev/" />
+  <meta property="og:title" content="LagOut Technologies — Work Without the Wait." />
+  <meta
+    property="og:description"
+    content="A product-first software studio engineering fast, frictionless software products—led by HumaveliOS."
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="LagOut Technologies — Work Without the Wait." />
+  <meta
+    name="twitter:description"
+    content="A product-first software studio engineering fast, frictionless software products—led by HumaveliOS."
+  />
+  <meta name="theme-color" content="#070d19" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -19,7 +43,6 @@
       --bg-base: #070d19;
       --bg-surface: #0f172a;
       --bg-card: #111c33;
-      --bg-card-hover: #152340;
       --border-subtle: rgba(148, 163, 184, 0.14);
       --border-cyan: rgba(56, 189, 248, 0.35);
       --text-primary: #f8fafc;
@@ -28,6 +51,7 @@
       --cyan: #38bdf8;
       --cyan-hover: #7dd3fc;
       --cyan-glow: rgba(56, 189, 248, 0.16);
+      --green: #34d399;
       --radius-lg: 16px;
       --radius-md: 10px;
       --max-width: 1120px;
@@ -79,7 +103,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(7, 13, 25, 0.8);
+      background: rgba(7, 13, 25, 0.82);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--border-subtle);
@@ -121,10 +145,24 @@
       font-weight: 500;
       color: var(--text-secondary);
       transition: color 0.2s ease;
+      position: relative;
+      padding: 4px 0;
     }
 
-    .nav-links a:hover {
+    .nav-links a:hover,
+    .nav-links a.active {
       color: var(--text-primary);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--cyan);
     }
 
     .status-badge {
@@ -305,6 +343,18 @@
       font-size: 1rem;
     }
 
+    /* ================= SCROLL REVEAL ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
     /* ================= PRODUCTS ================= */
     .products-grid {
       display: grid;
@@ -378,14 +428,75 @@
       color: var(--text-secondary);
       font-size: 0.98rem;
       line-height: 1.65;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
+    }
+
+    /* Mini Dark UI Preview Strip for HumaveliOS */
+    .ui-preview {
+      background: rgba(7, 13, 25, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 20px;
+      font-size: 0.78rem;
+    }
+
+    .ui-preview-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .ui-dots {
+      display: inline-flex;
+      gap: 5px;
+    }
+
+    .ui-dots span {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: rgba(148, 163, 184, 0.3);
+    }
+
+    .ui-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .ui-metric {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.1);
+      border-radius: 6px;
+      padding: 8px 10px;
+    }
+
+    .ui-metric-label {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .ui-metric-val {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 0.82rem;
+    }
+
+    .ui-metric-val.live {
+      color: var(--green);
     }
 
     .tag-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 28px;
+      margin-bottom: 26px;
     }
 
     .tag {
@@ -417,18 +528,58 @@
       transform: translateX(2px);
     }
 
-    .coming-soon-pill {
-      display: inline-flex;
-      align-items: center;
-      width: fit-content;
-      padding: 9px 16px;
+    /* Waitlist Form for Product 02 */
+    .waitlist-form {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .waitlist-input {
+      flex: 1 1 200px;
+      padding: 10px 14px;
       border-radius: var(--radius-md);
-      font-size: 0.86rem;
-      font-weight: 600;
+      border: 1px solid var(--border-subtle);
+      background: rgba(7, 13, 25, 0.75);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .waitlist-input:focus {
+      border-color: var(--cyan);
+    }
+
+    .waitlist-input::placeholder {
       color: var(--text-muted);
-      background: rgba(148, 163, 184, 0.08);
-      border: 1px solid rgba(148, 163, 184, 0.16);
-      cursor: default;
+    }
+
+    .waitlist-btn {
+      padding: 10px 18px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-cyan);
+      background: rgba(56, 189, 248, 0.12);
+      color: var(--cyan);
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .waitlist-btn:hover {
+      background: var(--cyan);
+      color: #04101f;
+    }
+
+    .waitlist-msg {
+      margin-top: 10px;
+      font-size: 0.82rem;
+      color: var(--green);
+      display: none;
     }
 
     /* ================= PRINCIPLES ================= */
@@ -545,10 +696,7 @@
 
     /* ================= RESPONSIVE ================= */
     @media (max-width: 900px) {
-      .principles-grid {
-        grid-template-columns: 1fr;
-      }
-
+      .principles-grid,
       .products-grid {
         grid-template-columns: 1fr;
       }
@@ -574,6 +722,10 @@
 
       .product-card {
         padding: 24px;
+      }
+
+      .ui-metrics {
+        grid-template-columns: 1fr;
       }
     }
   </style>
@@ -655,7 +807,7 @@
 
         <div class="products-grid">
           <!-- Card 1: Flagship Product (Live) -->
-          <article class="product-card featured">
+          <article class="product-card featured reveal">
             <div>
               <div class="product-pill pill-live">
                 <span class="status-dot" aria-hidden="true"></span>
@@ -666,6 +818,29 @@
                 Our flagship platform built to streamline operations and eliminate workflow
                 friction with zero-wait performance.
               </p>
+
+              <!-- Lightweight Dark UI Preview -->
+              <div class="ui-preview" aria-hidden="true">
+                <div class="ui-preview-bar">
+                  <div class="ui-dots"><span></span><span></span><span></span></div>
+                  <span>humavelios.cv</span>
+                </div>
+                <div class="ui-metrics">
+                  <div class="ui-metric">
+                    <span class="ui-metric-label">Status</span>
+                    <span class="ui-metric-val live">● Operational</span>
+                  </div>
+                  <div class="ui-metric">
+                    <span class="ui-metric-label">Engine</span>
+                    <span class="ui-metric-val">People + Work</span>
+                  </div>
+                  <div class="ui-metric">
+                    <span class="ui-metric-label">Latency</span>
+                    <span class="ui-metric-val">Zero-Wait</span>
+                  </div>
+                </div>
+              </div>
+
               <div class="tag-row">
                 <span class="tag">People Intelligence</span>
                 <span class="tag">Workflow Engine</span>
@@ -684,7 +859,7 @@
           </article>
 
           <!-- Card 2: Next Product (In Pipeline) -->
-          <article class="product-card pipeline">
+          <article class="product-card pipeline reveal">
             <div>
               <div class="product-pill pill-dev">
                 PRODUCT 02 &bull; IN DEVELOPMENT
@@ -696,7 +871,23 @@
               </p>
             </div>
 
-            <span class="coming-soon-pill">Coming Soon</span>
+            <div>
+              <!-- TODO: Connect form submission to a Cloudflare Pages Function or Formspree endpoint when ready -->
+              <form class="waitlist-form" id="waitlistForm">
+                <input
+                  type="email"
+                  class="waitlist-input"
+                  id="waitlistEmail"
+                  placeholder="Enter email for early access"
+                  aria-label="Email address for early access"
+                  required
+                />
+                <button type="submit" class="waitlist-btn">Notify Me</button>
+              </form>
+              <p class="waitlist-msg" id="waitlistMsg">
+                You're on the early-access list. We'll notify you at launch.
+              </p>
+            </div>
           </article>
         </div>
       </div>
@@ -714,8 +905,7 @@
         </div>
 
         <div class="principles-grid">
-          <!-- Principle 1 -->
-          <article class="principle-card">
+          <article class="principle-card reveal">
             <div class="icon-box" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
@@ -728,8 +918,7 @@
             </p>
           </article>
 
-          <!-- Principle 2 -->
-          <article class="principle-card">
+          <article class="principle-card reveal">
             <div class="icon-box" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="3"></circle>
@@ -743,8 +932,7 @@
             </p>
           </article>
 
-          <!-- Principle 3 -->
-          <article class="principle-card">
+          <article class="principle-card reveal">
             <div class="icon-box" aria-hidden="true">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
@@ -791,6 +979,7 @@
   </footer>
 
   <script>
+    // Mobile Menu Toggle
     const toggle = document.getElementById("mobileToggle");
     const menu = document.getElementById("mobileMenu");
 
@@ -804,6 +993,51 @@
         menu.classList.remove("open");
         toggle.setAttribute("aria-expanded", "false");
       });
+    });
+
+    // Scroll Reveal for Cards
+    const revealEls = document.querySelectorAll(".reveal");
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.15 }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    // Active Navbar Link Highlighting
+    const sections = document.querySelectorAll("section[id], footer[id]");
+    const navLinks = document.querySelectorAll(".nav-links a");
+
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: "-40% 0px -50% 0px" }
+    );
+    sections.forEach((sec) => navObserver.observe(sec));
+
+    // Waitlist Form Handler
+    const waitlistForm = document.getElementById("waitlistForm");
+    const waitlistEmail = document.getElementById("waitlistEmail");
+    const waitlistMsg = document.getElementById("waitlistMsg");
+
+    waitlistForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!waitlistEmail.value.trim()) return;
+      waitlistMsg.style.display = "block";
+      waitlistEmail.value = "";
     });
   </script>
 </body>
