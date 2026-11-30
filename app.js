@@ -164,7 +164,7 @@
         const data = await res.json().catch(() => ({}));
 
         if (!res.ok) {
-          throw new Error(data.error || "Submission failed. Please email hello@lagout.tech.");
+          throw new Error(data.error || "Submission failed. Please email contact.lagouttech@gmail.com.");
         }
 
         statusEl.className = "form-feedback success";
@@ -172,7 +172,7 @@
         form.reset();
       } catch (err) {
         statusEl.className = "form-feedback error";
-        statusEl.textContent = err.message || "Network error. Please email hello@lagout.tech.";
+        statusEl.textContent = err.message || "Network error. Please email contact.lagouttech@gmail.com.";
       } finally {
         submitBtn.disabled = false;
         submitBtn.textContent = defaultLabel;

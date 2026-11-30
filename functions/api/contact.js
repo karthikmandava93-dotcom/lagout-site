@@ -1,6 +1,6 @@
 // Cloudflare Pages Function: POST /api/contact
 // Bind optional environment variables in Cloudflare Pages -> Settings -> Environment Variables:
-//   RESEND_API_KEY   (optional: forwards demo requests to hello@lagout.tech via Resend)
+//   RESEND_API_KEY   (optional: forwards demo requests to contact.lagouttech@gmail.com via Resend)
 //   FORMSPREE_URL    (optional: forwards JSON payload to your Formspree endpoint)
 //   LEADS_KV         (optional: Cloudflare KV namespace binding to persist submissions)
 
@@ -54,7 +54,7 @@ export async function onRequestPost(context) {
       });
       if (!fsRes.ok) {
         return new Response(
-          JSON.stringify({ error: "Upstream form relay failed. Please email hello@lagout.tech directly." }),
+          JSON.stringify({ error: "Upstream form relay failed. Please email contact.lagouttech@gmail.com directly." }),
           { status: 502, headers }
         );
       }
@@ -70,7 +70,7 @@ export async function onRequestPost(context) {
         },
         body: JSON.stringify({
           from: "LagOut Site <onboarding@resend.dev>",
-          to: ["hello@lagout.tech"],
+          to: ["contact.lagouttech@gmail.com"],
           reply_to: email,
           subject: `Demo Request from ${name}`,
           text: `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
