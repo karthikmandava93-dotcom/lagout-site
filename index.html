@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LagOut Technologies — Work Without the Wait.</title>
+  <meta name="description" content="Lagout Technologies is a product-first software studio building fast, frictionless software products including HumaveliOS.">
+  <meta name="theme-color" content="#0B1120">
+
+  <!-- Google Fonts: Inter with system-ui fallback -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN for rapid utility styling with zero build step -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#0B1120',
+              900: '#0F172A',
+              850: '#111827',
+              800: '#162033',
+            },
+            electric: {
+              400: '#38BDF8',
+              300: '#7DD3FC',
+            }
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-[#0B1120] text-[#F8FAFC] font-sans antialiased selection:bg-[#38BDF8]/30 selection:text-[#F8FAFC] overflow-x-hidden">
+
+  <!-- =====================================================================
+       SECTION 1: STICKY NAVIGATION BAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-50 w-full bg-[#0B1120]/80 backdrop-blur-md border-b border-[rgba(148,163,184,0.14)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+
+        <!-- Brand Mark: No space between "Lag" and "Out" -->
+        <a href="#" class="inline-flex items-center rounded-lg py-1.5 pr-2 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]/70 group" aria-label="LagOut Technologies Home">
+          <span class="text-lg sm:text-xl font-bold tracking-tight text-[#F8FAFC]">
+            Lag<span class="text-[#38BDF8]">Out</span> Technologies
+          </span>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-2" aria-label="Primary Navigation">
+          <a href="#products" data-nav-link="products" class="px-3.5 py-2 rounded-lg text-sm font-medium text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-white/[0.04] transition-colors duration-200">
+            Products
+          </a>
+          <a href="#principles" data-nav-link="principles" class="px-3.5 py-2 rounded-lg text-sm font-medium text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-white/[0.04] transition-colors duration-200">
+            Principles
+          </a>
+          <a href="#contact" data-nav-link="contact" class="px-3.5 py-2 rounded-lg text-sm font-medium text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-white/[0.04] transition-colors duration-200">
+            Contact
+          </a>
+        </nav>
+
+        <!-- Right Status Badge & Mobile Menu Button -->
+        <div class="flex items-center gap-3">
+          <!-- Zero-Lag Systems Pill Badge -->
+          <div class="hidden sm:inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111827]/90 border border-[#38BDF8]/30 text-xs font-medium tracking-wide text-[#F8FAFC] shadow-sm">
+            <span class="relative flex h-2 w-2" aria-hidden="true">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#38BDF8] opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-[#38BDF8]"></span>
+            </span>
+            <span>Zero-Lag Systems</span>
+          </div>
+
+          <!-- Mobile Hamburger Toggle -->
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-[#162033] border border-[rgba(148,163,184,0.14)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            <!-- Hamburger Icon -->
+            <svg id="icon-menu" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <!-- Close Icon -->
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-[rgba(148,163,184,0.14)] bg-[#0F172A]/95 backdrop-blur-lg">
+      <div class="max-w-6xl mx-auto px-4 pt-3 pb-5 space-y-1.5">
+        <a href="#products" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-[#162033] transition-colors">
+          Products
+        </a>
+        <a href="#principles" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-[#162033] transition-colors">
+          Principles
+        </a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-[#94A3B8] hover:text-[#F8FAFC] hover:bg-[#162033] transition-colors">
+          Contact
+        </a>
+        <!-- Mobile Zero-Lag Systems Pill -->
+        <div class="pt-3 px-1 sm:hidden">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#111827] border border-[#38BDF8]/30 text-xs font-medium text-[#F8FAFC]">
+            <span class="relative flex h-2 w-2" aria-hidden="true">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#38BDF8] opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-[#38BDF8]"></span>
+            </span>
+            <span>Zero-Lag Systems</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         SECTION 2: HERO SECTION
+         =================================================================== -->
+    <section class="relative isolate overflow-hidden pt-20 pb-20 sm:pt-28 sm:pb-28 lg:pt-36 lg:pb-32">
+      <!-- Restrained Ambient Cyan Glow Backdrop -->
+      <div class="pointer-events-none absolute inset-x-0 -top-24 -z-10 flex justify-center overflow-hidden" aria-hidden="true">
+        <div class="w-[36rem] sm:w-[48rem] h-[22rem] sm:h-[26rem] rounded-full bg-[#38BDF8]/[0.11] blur-[120px]"></div>
+      </div>
+      <!-- Subtle Horizontal Hairline Accent -->
+      <div class="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-[rgba(148,163,184,0.16)] to-transparent" aria-hidden="true"></div>
+
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- Headline -->
+        <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#F8FAFC] leading-[1.08]">
+          Work Without <span class="text-[#38BDF8]">the Wait.</span>
+        </h1>
+
+        <!-- Subheadline -->
+        <p class="mt-6 sm:mt-7 max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-[#94A3B8] leading-relaxed">
+          We engineer fast, frictionless software products that eliminate operational lag and manual bottlenecks—built for speed, reliability, and scale.
+        </p>
+
+        <!-- Primary & Secondary CTA Buttons -->
+        <div class="mt-9 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4 max-w-md sm:max-w-none mx-auto">
+          <a
+            href="#products"
+            class="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#38BDF8] hover:bg-[#7DD3FC] text-[#0B1120] font-bold text-sm sm:text-base shadow-[0_0_24px_-6px_rgba(56,189,248,0.55)] hover:shadow-[0_0_32px_-4px_rgba(56,189,248,0.75)] transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1120]"
+          >
+            <span>Explore Products</span>
+            <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+
+          <a
+            href="#principles"
+            class="inline-flex items-center justify-center px-7 py-3.5 rounded-xl bg-[#111827] hover:bg-[#162033] text-[#F8FAFC] font-semibold text-sm sm:text-base border border-[rgba(148,163,184,0.2)] hover:border-[rgba(148,163,184,0.38)] transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1120]"
+          >
+            Our Principles
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 3: OUR PRODUCTS SHOWCASE
+         =================================================================== -->
+    <section id="products" class="scroll-mt-20 py-20 sm:py-24 lg:py-28">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] text-[#38BDF8]">
+            Product Portfolio
+          </p>
+          <h2 class="mt-2.5 text-3xl sm:text-4xl font-bold tracking-tight text-[#F8FAFC]">
+            Our Products
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-[#94A3B8]">
+            Proprietary software designed, built, and scaled in-house under the Lagout Technologies umbrella.
+          </p>
+        </div>
+
+        <!-- 2-Card Responsive Grid -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+
+          <!-- CARD 1: FLAGSHIP PRODUCT (LIVE) -->
+          <article class="group relative flex flex-col justify-between p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-[#162033] to-[#111827] border border-[#38BDF8]/30 hover:border-[#38BDF8]/65 shadow-[0_8px_32px_-12px_rgba(0,0,0,0.6)] hover:shadow-[0_0_44px_-12px_rgba(56,189,248,0.28)] transition-all duration-300">
+            <!-- Subtle Top Highlight Edge -->
+            <div class="pointer-events-none absolute inset-x-8 top-0 h-px bg-gradient-to-r from-transparent via-[#38BDF8]/60 to-transparent" aria-hidden="true"></div>
+
+            <div>
+              <!-- Live Status Pill -->
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#38BDF8]/10 border border-[#38BDF8]/30 text-xs font-semibold tracking-wider text-[#38BDF8]">
+                <span class="relative flex h-2 w-2" aria-hidden="true">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#38BDF8] opacity-80"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-[#38BDF8]"></span>
+                </span>
+                <span>PRODUCT 01 &bull; LIVE</span>
+              </div>
+
+              <!-- Product Title -->
+              <h3 class="mt-5 text-2xl sm:text-3xl font-bold tracking-tight text-[#F8FAFC] group-hover:text-white transition-colors">
+                HumaveliOS
+              </h3>
+
+              <!-- Product Description -->
+              <p class="mt-3.5 text-sm sm:text-base text-[#94A3B8] leading-relaxed">
+                Our flagship platform built to streamline operations and eliminate workflow friction with zero-wait performance.
+              </p>
+
+              <!-- TODO: Update HumaveliOS feature tags here -->
+              <div class="mt-6 flex flex-wrap gap-2" aria-label="HumaveliOS key capabilities">
+                <span class="px-3 py-1 rounded-lg bg-[#0B1120]/70 border border-[rgba(148,163,184,0.16)] text-xs font-medium text-[#CBD5E1]">
+                  Operations
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-[#0B1120]/70 border border-[rgba(148,163,184,0.16)] text-xs font-medium text-[#CBD5E1]">
+                  Workflow Engine
+                </span>
+                <span class="px-3 py-1 rounded-lg bg-[#0B1120]/70 border border-[rgba(148,163,184,0.16)] text-xs font-medium text-[#CBD5E1]">
+                  Zero-Wait UX
+                </span>
+              </div>
+              <!-- /TODO: Update HumaveliOS feature tags here -->
+            </div>
+
+            <!-- Action Link -->
+            <div class="mt-8 pt-6 border-t border-[rgba(148,163,184,0.12)]">
+              <!-- TODO: PLUG IN LIVE HUMAVELIOS URL BELOW -->
+              <a
+                href="https://YOUR_HUMAVELIOS_URL_HERE"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-humavelios-link="true"
+                class="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-5 py-3 rounded-xl bg-[#38BDF8]/15 hover:bg-[#38BDF8] text-[#38BDF8] hover:text-[#0B1120] border border-[#38BDF8]/40 hover:border-[#38BDF8] font-semibold text-sm transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+              >
+                <span>Launch HumaveliOS</span>
+                <span aria-hidden="true" class="transition-transform duration-200 group-hover:translate-x-0.5">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- CARD 2: NEXT PRODUCT (IN PIPELINE) -->
+          <article class="relative flex flex-col justify-between p-6 sm:p-8 rounded-2xl bg-[#111827]/70 border border-dashed border-slate-700/80 hover:border-slate-600/90 transition-colors duration-300">
+            <div>
+              <!-- In Development Status Pill -->
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/80 border border-[rgba(148,163,184,0.18)] text-xs font-semibold tracking-wider text-[#94A3B8]">
+                <span class="h-1.5 w-1.5 rounded-full bg-[#94A3B8]" aria-hidden="true"></span>
+                <span>PRODUCT 02 &bull; IN DEVELOPMENT</span>
+              </div>
+
+              <!-- Product Title -->
+              <h3 class="mt-5 text-2xl sm:text-3xl font-bold tracking-tight text-[#F8FAFC]/90">
+                LagOut Labs &mdash; Next Release
+              </h3>
+
+              <!-- Product Description -->
+              <p class="mt-3.5 text-sm sm:text-base text-[#94A3B8] leading-relaxed">
+                Currently in active development. Engineered to bring zero-lag execution to everyday workflows.
+              </p>
+            </div>
+
+            <!-- Non-Interactive Muted Coming Soon Pill -->
+            <div class="mt-8 pt-6 border-t border-[rgba(148,163,184,0.1)]">
+              <span class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0F172A] border border-[rgba(148,163,184,0.14)] text-xs sm:text-sm font-medium text-[#94A3B8] select-none">
+                <svg class="w-4 h-4 text-slate-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <span>Coming Soon</span>
+              </span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 4: ENGINEERING PRINCIPLES ("HOW WE BUILD")
+         =================================================================== -->
+    <section id="principles" class="scroll-mt-20 py-20 sm:py-24 lg:py-28 bg-[#0F172A]/60 border-t border-[rgba(148,163,184,0.1)]">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="max-w-2xl">
+          <p class="text-xs sm:text-sm font-semibold uppercase tracking-[0.16em] text-[#38BDF8]">
+            Our Principles
+          </p>
+          <h2 class="mt-2.5 text-3xl sm:text-4xl font-bold tracking-tight text-[#F8FAFC]">
+            How We Build
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-[#94A3B8]">
+            The internal engineering standards behind every product that ships from Lagout.
+          </p>
+        </div>
+
+        <!-- 3-Column Feature Card Grid -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Principle 1: Zero-Latency Architecture -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-[#111827] border border-[rgba(148,163,184,0.14)] hover:border-[#38BDF8]/35 hover:bg-[#162033]/80 transition-all duration-200">
+            <div class="w-12 h-12 rounded-xl bg-[#38BDF8]/10 border border-[#38BDF8]/20 flex items-center justify-center text-[#38BDF8]">
+              <!-- Lightning Bolt SVG -->
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+              </svg>
+            </div>
+            <h3 class="mt-5 text-lg sm:text-xl font-bold text-[#F8FAFC] tracking-tight">
+              Zero-Latency Architecture
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-[#94A3B8] leading-relaxed">
+              Every Lagout product is engineered from the ground up for instant load times, responsive interfaces, and uninterrupted uptime.
+            </p>
+          </div>
+
+          <!-- Principle 2: Frictionless Automation -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-[#111827] border border-[rgba(148,163,184,0.14)] hover:border-[#38BDF8]/35 hover:bg-[#162033]/80 transition-all duration-200">
+            <div class="w-12 h-12 rounded-xl bg-[#38BDF8]/10 border border-[#38BDF8]/20 flex items-center justify-center text-[#38BDF8]">
+              <!-- Automated Workflow / Connected Nodes SVG -->
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h.01M7 17h.01M17 12h.01M9.5 7.5l5 3.5m-5 5.5l5-3.5M7 9.5v5" />
+                <circle cx="7" cy="7" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="7" cy="17" r="2.5" stroke="currentColor" stroke-width="1.8" />
+                <circle cx="17" cy="12" r="2.5" stroke="currentColor" stroke-width="1.8" />
+              </svg>
+            </div>
+            <h3 class="mt-5 text-lg sm:text-xl font-bold text-[#F8FAFC] tracking-tight">
+              Frictionless Automation
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-[#94A3B8] leading-relaxed">
+              We replace repetitive manual steps with intelligent background workflows so users spend zero time waiting.
+            </p>
+          </div>
+
+          <!-- Principle 3: Relentless Execution -->
+          <div class="p-6 sm:p-7 rounded-2xl bg-[#111827] border border-[rgba(148,163,184,0.14)] hover:border-[#38BDF8]/35 hover:bg-[#162033]/80 transition-all duration-200">
+            <div class="w-12 h-12 rounded-xl bg-[#38BDF8]/10 border border-[#38BDF8]/20 flex items-center justify-center text-[#38BDF8]">
+              <!-- Rocket / Rapid Execution SVG -->
+              <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
+              </svg>
+            </div>
+            <h3 class="mt-5 text-lg sm:text-xl font-bold text-[#F8FAFC] tracking-tight">
+              Relentless Execution
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-[#94A3B8] leading-relaxed">
+              We build focused, production-ready products rapidly—shipping real software and iterating in real time.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       SECTION 5: MINIMAL FOOTER & CONTACT
+       ===================================================================== -->
+  <footer id="contact" class="scroll-mt-20 bg-[#0B1120] border-t border-[rgba(148,163,184,0.14)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+
+        <!-- Brand & Tagline -->
+        <div>
+          <a href="#" class="inline-block text-lg font-bold tracking-tight text-[#F8FAFC] rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]">
+            Lag<span class="text-[#38BDF8]">Out</span> Technologies
+          </a>
+          <p class="mt-1.5 text-sm text-[#94A3B8]">
+            Work Without the Wait.
+          </p>
+        </div>
+
+        <!-- Footer Navigation Links -->
+        <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-medium text-[#94A3B8]" aria-label="Footer Navigation">
+          <a href="#products" class="hover:text-[#F8FAFC] transition-colors py-1">
+            Products
+          </a>
+          <span class="text-slate-700 select-none" aria-hidden="true">|</span>
+          <!-- TODO: PLUG IN LIVE HUMAVELIOS URL BELOW -->
+          <a
+            href="https://YOUR_HUMAVELIOS_URL_HERE"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-humavelios-link="true"
+            class="hover:text-[#38BDF8] transition-colors py-1"
+          >
+            HumaveliOS
+          </a>
+          <span class="text-slate-700 select-none" aria-hidden="true">|</span>
+          <a href="#principles" class="hover:text-[#F8FAFC] transition-colors py-1">
+            Principles
+          </a>
+        </nav>
+
+        <!-- Direct Contact Email -->
+        <div>
+          <a
+            href="mailto:hello@lagout.tech"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#111827] hover:bg-[#162033] border border-[rgba(148,163,184,0.16)] hover:border-[#38BDF8]/40 text-sm font-medium text-[#F8FAFC] hover:text-[#38BDF8] transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#38BDF8]"
+          >
+            <svg class="w-4 h-4 text-[#38BDF8]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <span>hello@lagout.tech</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="mt-10 pt-6 border-t border-[rgba(148,163,184,0.1)] flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 Lagout Technologies. All rights reserved.</p>
+        <p class="text-slate-600">Built for speed, reliability, and scale.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Non-intrusive Toast Notification (shown only if placeholder HumaveliOS URL is clicked before updating) -->
+  <div
+    id="url-toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 right-5 z-50 max-w-sm px-4 py-3 rounded-xl bg-[#162033] border border-[#38BDF8]/40 text-xs sm:text-sm text-[#F8FAFC] shadow-2xl opacity-0 pointer-events-none translate-y-2 transition-all duration-200"
+  >
+    <p class="font-semibold text-[#38BDF8]">HumaveliOS URL Placeholder</p>
+    <p class="mt-0.5 text-[#94A3B8]">Replace <code class="text-[#F8FAFC] bg-[#0B1120] px-1.5 py-0.5 rounded">YOUR_HUMAVELIOS_URL_HERE</code> in <code class="text-[#F8FAFC] bg-[#0B1120] px-1.5 py-0.5 rounded">index.html</code> with your live URL before deploying.</p>
+  </div>
+
+  <!-- Minimal Vanilla JavaScript: Mobile Menu Toggle, Active Nav State, and Safe Placeholder Guard -->
+  <script>
+    (function () {
+      'use strict';
+
+      document.addEventListener('DOMContentLoaded', function () {
+        try {
+          // 1. Mobile Navigation Toggle
+          const menuBtn = document.getElementById('mobile-menu-btn');
+          const mobileMenu = document.getElementById('mobile-menu');
+          const iconMenu = document.getElementById('icon-menu');
+          const iconClose = document.getElementById('icon-close');
+          const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+          function setMenuState(isOpen) {
+            if (!menuBtn || !mobileMenu || !iconMenu || !iconClose) return;
+            menuBtn.setAttribute('aria-expanded', String(isOpen));
+            mobileMenu.classList.toggle('hidden', !isOpen);
+            iconMenu.classList.toggle('hidden', isOpen);
+            iconClose.classList.toggle('hidden', !isOpen);
+          }
+
+          if (menuBtn) {
+            menuBtn.addEventListener('click', function () {
+              const isCurrentlyOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+              setMenuState(!isCurrentlyOpen);
+            });
+          }
+
+          // Close mobile menu when any navigation link is tapped
+          mobileNavLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              setMenuState(false);
+            });
+          });
+
+          // Close mobile menu on Escape key
+          document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+              setMenuState(false);
+            }
+          });
+
+          // 2. Active Navigation Highlighting via IntersectionObserver
+          const desktopLinks = document.querySelectorAll('[data-nav-link]');
+          const sections = ['products', 'principles', 'contact']
+            .map(function (id) { return document.getElementById(id); })
+            .filter(Boolean);
+
+          if ('IntersectionObserver' in window && sections.length > 0 && desktopLinks.length > 0) {
+            const observer = new IntersectionObserver(
+              function (entries) {
+                entries.forEach(function (entry) {
+                  if (entry.isIntersecting) {
+                    const activeId = entry.target.id;
+                    desktopLinks.forEach(function (link) {
+                      const isMatch = link.getAttribute('data-nav-link') === activeId;
+                      link.classList.toggle('text-[#38BDF8]', isMatch);
+                      link.classList.toggle('bg-[#38BDF8]/10', isMatch);
+                      link.classList.toggle('text-[#94A3B8]', !isMatch);
+                    });
+                  }
+                });
+              },
+              { rootMargin: '-35% 0px -55% 0px', threshold: 0 }
+            );
+
+            sections.forEach(function (section) {
+              observer.observe(section);
+            });
+          }
+
+          // 3. Guard for Unconfigured HumaveliOS Placeholder URL
+          // Once replaced with a real URL, links navigate externally without interruption.
+          const humaveliLinks = document.querySelectorAll('[data-humavelios-link="true"]');
+          const toast = document.getElementById('url-toast');
+          let toastTimer = null;
+
+          humaveliLinks.forEach(function (link) {
+            link.addEventListener('click', function (event) {
+              const href = link.getAttribute('href') || '';
+              if (href.indexOf('https://www.humavelios.cv/') !== -1 || href === '#') {
+                event.preventDefault();
+                if (!toast) return;
+                toast.classList.remove('opacity-0', 'pointer-events-none', 'translate-y-2');
+                toast.classList.add('opacity-100', 'translate-y-0');
+
+                if (toastTimer) clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () {
+                  toast.classList.add('opacity-0', 'pointer-events-none', 'translate-y-2');
+                  toast.classList.remove('opacity-100', 'translate-y-0');
+                }, 4000);
+              }
+            });
+          });
+        } catch (err) {
+          console.error('Navigation initialization error:', err);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
