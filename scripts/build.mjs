@@ -57,7 +57,7 @@ for (const dir of COPY_DIRS) {
 
 // Sanity checks on built HTML
 const builtHtml = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
-for (const required of ['</head>', 'styles.css', 'app.js', '/api/contact', '/api/waitlist', 'hello@lagout.tech']) {
+for (const required of ['</head>', 'styles.css', 'app.js', '/api/contact', '/api/waitlist', 'contact.lagout@gmail.com']) {
   if (!builtHtml.includes(required)) {
     throw new Error(`Build verification failed: index.html missing "${required}"`);
   }
