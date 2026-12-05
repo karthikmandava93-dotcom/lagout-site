@@ -1,3 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
-Sitemap: https://pages.dev
+
+Sitemap: https://lagoutsite.pages.dev/sitemap.xml
