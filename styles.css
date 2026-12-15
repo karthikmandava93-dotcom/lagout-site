@@ -859,6 +859,7 @@ button, input, textarea {
   height: 44px;
   border-radius: 11px;
   border: 1px solid var(--border-strong);
+  object-fit: cover;
 }
 
 .product-title {
@@ -879,7 +880,7 @@ button, input, textarea {
   border-radius: var(--radius-md);
   overflow: hidden;
   border: 1px solid var(--border);
-  background: #050a18;
+  background: #f2f4ee;
 }
 
 .product-banner-wrap img {
